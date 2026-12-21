@@ -1,0 +1,30 @@
+=== arranque -1: últimas 5 líneas ===
+2026-12-20T20:32:33-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2054]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' uni
+2026-12-20T20:32:33-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service..
+2026-12-20T20:32:33-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2054]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-12-20T20:32:33-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-12-20T20:32:43-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+=== arranque -2: últimas 5 líneas ===
+2026-12-20T18:57:34-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2052]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' uni
+2026-12-20T18:57:34-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service..
+2026-12-20T18:57:34-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2052]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-12-20T18:57:34-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-12-20T18:57:44-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+=== arranque -3: últimas 5 líneas ===
+2026-12-20T17:08:37-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE NetworkManager[2174]: <info>  [1797808117.7121] dhcp4 (wlp6s0): state changed new lease, address=192
+2026-12-20T17:08:37-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2051]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' uni
+2026-12-20T17:08:37-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service..
+2026-12-20T17:08:37-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2051]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-12-20T17:08:37-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+=== arranque -4: últimas 5 líneas ===
+2026-12-20T14:43:58-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2047]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' uni
+2026-12-20T14:43:58-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service..
+2026-12-20T14:43:58-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2047]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-12-20T14:43:58-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-12-20T14:44:08-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+=== arranque -5: últimas 5 líneas ===
+2026-12-20T01:14:08-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2065]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' uni
+2026-12-20T01:14:08-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service..
+2026-12-20T01:14:08-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE dbus-daemon[2065]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-12-20T01:14:08-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-12-20T01:14:18-06:00 mike-ROG-Flow-X13-GV301RE-GV301RE systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.

@@ -1,0 +1,10 @@
+paso,modelo,regla,F1 macro,F1 Discontinuo,"factores (Continuo, Discontinuo) por pliegue",pliegues con un factor en el borde
+A,Regresión logística,argmax (convencional),75.88593906801538,63.43154246100519,,
+A,Regresión logística,"factores, rejilla original (0.5 a 3)",78.85860306642088,66.32124352331607,"(0.5, 0.5); (0.5, 0.5); (0.5, 0.5); (0.5, 0.5); (0.5, 0.5)",5 de 5
+A,Regresión logística,"factores, rejilla ampliada (0.1 a 3)",79.8895964233091,66.13076098606645,"(0.2, 0.5); (0.2, 0.35); (0.15, 0.35); (0.15, 0.4); (0.15, 0.3)",0 de 5
+A,Gradient Boosting,argmax (convencional),77.97803486248108,64.04673393520977,,
+A,Gradient Boosting,"factores, rejilla original (0.5 a 3)",77.9127659687861,64.11977284460507,"(1.5, 3); (1.25, 1); (1.25, 1.5); (1.5, 1.25); (1.25, 1)",1 de 5
+A,Gradient Boosting,"factores, rejilla ampliada (0.1 a 3)",77.92587698451011,63.92177045805455,"(1.5, 3); (1.25, 1); (1.25, 1.5); (0.45, 1.25); (1.25, 1)",1 de 5
+D,Regresión logística,argmax (convencional),75.76629343162944,63.55382619974059,,
+D,Regresión logística,"factores, rejilla original (0.5 a 3)",78.58051191121433,65.59751681324366,"(0.5, 0.5); (0.5, 0.5); (0.5, 0.5); (0.5, 0.5); (0.5, 0.5)",5 de 5
+D,Regresión logística,"factores, rejilla ampliada (0.1 a 3)",79.5606720691003,65.60264171711613,"(0.25, 0.4); (0.15, 0.25); (0.15, 0.35); (0.2, 0.4); (0.2, 0.35)",0 de 5

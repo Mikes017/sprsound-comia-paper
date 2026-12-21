@@ -1,0 +1,9 @@
+# Copia del repositorio de Edgar: solo lectura, nunca forma parte de este repo
+sprsound-multiscale/
+# Dataset (se descarga aparte)
+SPRSound-main/
+*.zip
+# Temporales
+*.tmp
+__pycache__/
+.ipynb_checkpoints/

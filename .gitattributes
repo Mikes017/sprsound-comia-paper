@@ -1,0 +1,4 @@
+*.pkl  binary
+*.png  binary
+*.docx binary
+*.ps1  text eol=crlf

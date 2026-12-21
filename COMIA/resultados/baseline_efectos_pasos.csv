@@ -1,0 +1,19 @@
+cambio,modelo,métrica,diferencia,IC 95 %,p (permutación)
+B − A: pesos de XGBoost corregidos,XGBoost,F1 Discontinuo,3.4296277018144394,0.3 a 6.4,0.042495750424957505
+B − A: pesos de XGBoost corregidos,XGBoost,F1 macro,4.443970954692489,2.7 a 6.4,9.999000099990002e-05
+C − anterior: variables corregidas,Regresión logística,F1 Discontinuo,-0.25542822474383087,-1.0 a 0.5,0.49455054494550543
+C − anterior: variables corregidas,Regresión logística,F1 macro,-0.19107071040056667,-0.8 a 0.4,0.5156484351564844
+C − anterior: variables corregidas,Random forest,F1 Discontinuo,-0.5171843709253707,-1.8 a 0.6,0.39336066393360664
+C − anterior: variables corregidas,Random forest,F1 macro,-0.1254882349126234,-0.8 a 0.7,0.7506249375062494
+C − anterior: variables corregidas,Gradient Boosting,F1 Discontinuo,0.05041495602570478,-1.5 a 1.5,0.9533046695330467
+C − anterior: variables corregidas,Gradient Boosting,F1 macro,0.40882637359054286,-0.7 a 1.5,0.4587541245875412
+C − anterior: variables corregidas,XGBoost,F1 Discontinuo,-0.009754717625312992,-1.4 a 1.5,0.9917008299170083
+C − anterior: variables corregidas,XGBoost,F1 macro,-0.32204743567001515,-1.2 a 0.4,0.42895710428957107
+D − C: rejilla en lugar de búsqueda aleatoria,Regresión logística,F1 Discontinuo,0.37771196347922853,-0.0 a 0.8,0.0851914808519148
+D − C: rejilla en lugar de búsqueda aleatoria,Regresión logística,F1 macro,0.07142507401462694,-0.2 a 0.4,0.6619338066193381
+D − C: rejilla en lugar de búsqueda aleatoria,Random forest,F1 Discontinuo,-0.5412109651779531,-2.3 a 1.3,0.6020397960203979
+D − C: rejilla en lugar de búsqueda aleatoria,Random forest,F1 macro,0.2961492329135069,-0.8 a 1.4,0.6234376562343765
+D − C: rejilla en lugar de búsqueda aleatoria,Gradient Boosting,F1 Discontinuo,0.07629284318187501,-1.7 a 2.1,0.9424057594240576
+D − C: rejilla en lugar de búsqueda aleatoria,Gradient Boosting,F1 macro,-0.0020976946190955914,-1.1 a 1.1,0.9972002799720028
+D − C: rejilla en lugar de búsqueda aleatoria,XGBoost,F1 Discontinuo,0.7572900656515316,-0.4 a 2.1,0.2111788821117888
+D − C: rejilla en lugar de búsqueda aleatoria,XGBoost,F1 macro,0.5706799187132816,-0.1 a 1.3,0.0978902109789021

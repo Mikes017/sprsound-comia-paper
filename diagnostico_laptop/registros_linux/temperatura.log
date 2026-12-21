@@ -1,0 +1,1049 @@
+16:15:39 cpu=+43.8°C gpu=+43.0°C carga=0.31
+16:15:50 cpu=+70.5°C gpu=+57.0°C carga=0.41
+16:16:00 cpu=+79.2°C gpu=+64.0°C carga=1.58
+16:16:10 cpu=+86.5°C gpu=+69.0°C carga=3.08
+16:16:20 cpu=+86.5°C gpu=+71.0°C carga=3.84
+16:16:30 cpu=+86.0°C gpu=+72.0°C carga=4.48
+16:16:40 cpu=+86.6°C gpu=+72.0°C carga=5.02
+16:16:50 cpu=+88.8°C gpu=+74.0°C carga=5.70
+16:17:00 cpu=+89.8°C gpu=+75.0°C carga=6.35
+16:17:10 cpu=+89.1°C gpu=+76.0°C carga=6.60
+16:17:20 cpu=+85.9°C gpu=+75.0°C carga=6.82
+16:17:30 cpu=+87.5°C gpu=+75.0°C carga=7.00
+16:17:40 cpu=+88.8°C gpu=+76.0°C carga=7.39
+16:17:51 cpu=+90.6°C gpu=+77.0°C carga=7.49
+16:18:01 cpu=+81.9°C gpu=+73.0°C carga=7.57
+16:18:11 cpu=+80.4°C gpu=+70.0°C carga=7.71
+16:18:21 cpu=+79.0°C gpu=+70.0°C carga=7.84
+16:18:31 cpu=+77.1°C gpu=+69.0°C carga=7.94
+16:18:41 cpu=+76.1°C gpu=+69.0°C carga=8.18
+16:18:51 cpu=+76.2°C gpu=+68.0°C carga=8.23
+16:19:01 cpu=+90.2°C gpu=+76.0°C carga=8.19
+16:19:11 cpu=+89.6°C gpu=+76.0°C carga=8.32
+16:19:21 cpu=+82.0°C gpu=+73.0°C carga=8.35
+16:19:31 cpu=+79.9°C gpu=+71.0°C carga=8.29
+16:19:41 cpu=+78.8°C gpu=+71.0°C carga=8.25
+16:19:51 cpu=+79.6°C gpu=+70.0°C carga=8.50
+16:20:02 cpu=+77.4°C gpu=+70.0°C carga=8.43
+16:20:12 cpu=+76.5°C gpu=+69.0°C carga=8.36
+16:20:22 cpu=+76.4°C gpu=+69.0°C carga=8.30
+16:20:32 cpu=+76.1°C gpu=+69.0°C carga=8.26
+16:20:42 cpu=+77.6°C gpu=+68.0°C carga=8.22
+16:20:52 cpu=+76.5°C gpu=+69.0°C carga=8.18
+16:21:03 cpu=+77.0°C gpu=+69.0°C carga=8.32
+16:21:13 cpu=+75.8°C gpu=+68.0°C carga=8.42
+16:21:23 cpu=+89.2°C gpu=+75.0°C carga=8.51
+16:21:33 cpu=+88.1°C gpu=+75.0°C carga=8.43
+16:21:44 cpu=+81.6°C gpu=+73.0°C carga=8.22
+16:21:54 cpu=+78.1°C gpu=+71.0°C carga=8.18
+16:22:04 cpu=+77.5°C gpu=+70.0°C carga=8.16
+16:22:14 cpu=+77.5°C gpu=+70.0°C carga=8.29
+16:22:24 cpu=+76.8°C gpu=+70.0°C carga=8.32
+16:22:34 cpu=+76.2°C gpu=+69.0°C carga=8.27
+16:22:45 cpu=+75.9°C gpu=+69.0°C carga=8.35
+16:22:55 cpu=+76.0°C gpu=+69.0°C carga=8.29
+16:23:05 cpu=+76.1°C gpu=+69.0°C carga=8.25
+16:23:15 cpu=+75.8°C gpu=+69.0°C carga=8.29
+16:23:25 cpu=+75.8°C gpu=+69.0°C carga=8.25
+16:23:36 cpu=+76.2°C gpu=+69.0°C carga=8.21
+16:23:46 cpu=+76.2°C gpu=+69.0°C carga=8.17
+16:23:56 cpu=+79.0°C gpu=+69.0°C carga=8.15
+16:24:06 cpu=+78.1°C gpu=+69.0°C carga=8.12
+16:24:17 cpu=+78.2°C gpu=+68.0°C carga=8.10
+16:24:27 cpu=+76.5°C gpu=+68.0°C carga=8.33
+16:24:37 cpu=+75.8°C gpu=+69.0°C carga=8.28
+16:24:47 cpu=+76.4°C gpu=+69.0°C carga=8.23
+16:24:57 cpu=+76.1°C gpu=+69.0°C carga=8.20
+16:25:07 cpu=+76.0°C gpu=+69.0°C carga=8.25
+16:25:18 cpu=+75.9°C gpu=+69.0°C carga=8.21
+16:25:28 cpu=+76.4°C gpu=+69.0°C carga=8.18
+16:25:38 cpu=+75.9°C gpu=+69.0°C carga=8.23
+16:25:49 cpu=+75.9°C gpu=+69.0°C carga=8.19
+16:25:59 cpu=+77.4°C gpu=+69.0°C carga=8.16
+16:26:09 cpu=+77.1°C gpu=+69.0°C carga=8.14
+16:26:19 cpu=+76.8°C gpu=+69.0°C carga=8.12
+16:26:29 cpu=+76.2°C gpu=+69.0°C carga=8.10
+16:26:39 cpu=+77.1°C gpu=+69.0°C carga=8.08
+16:26:50 cpu=+78.2°C gpu=+69.0°C carga=8.22
+16:27:00 cpu=+77.2°C gpu=+69.0°C carga=8.18
+16:27:10 cpu=+77.8°C gpu=+69.0°C carga=8.21
+16:27:20 cpu=+78.0°C gpu=+69.0°C carga=8.18
+16:27:30 cpu=+78.1°C gpu=+68.0°C carga=8.15
+16:27:40 cpu=+77.1°C gpu=+69.0°C carga=8.13
+16:27:50 cpu=+77.0°C gpu=+68.0°C carga=8.11
+16:28:00 cpu=+77.2°C gpu=+69.0°C carga=8.32
+16:28:10 cpu=+77.1°C gpu=+69.0°C carga=8.27
+16:28:20 cpu=+77.1°C gpu=+68.0°C carga=8.23
+16:28:30 cpu=+77.4°C gpu=+69.0°C carga=8.20
+16:28:40 cpu=+77.6°C gpu=+68.0°C carga=8.16
+16:28:51 cpu=+77.8°C gpu=+69.0°C carga=8.22
+16:29:01 cpu=+77.2°C gpu=+69.0°C carga=8.27
+16:29:11 cpu=+76.5°C gpu=+68.0°C carga=8.22
+16:29:21 cpu=+76.8°C gpu=+69.0°C carga=8.19
+16:29:31 cpu=+76.6°C gpu=+69.0°C carga=8.16
+16:29:41 cpu=+77.0°C gpu=+69.0°C carga=8.13
+16:29:51 cpu=+77.0°C gpu=+69.0°C carga=8.11
+16:30:01 cpu=+77.0°C gpu=+69.0°C carga=8.18
+16:30:11 cpu=+77.2°C gpu=+69.0°C carga=8.15
+16:30:21 cpu=+77.1°C gpu=+69.0°C carga=8.20
+16:30:31 cpu=+77.1°C gpu=+69.0°C carga=8.17
+16:30:42 cpu=+78.8°C gpu=+69.0°C carga=8.14
+16:30:52 cpu=+76.9°C gpu=+69.0°C carga=8.12
+16:31:02 cpu=+76.6°C gpu=+69.0°C carga=8.10
+16:31:12 cpu=+76.6°C gpu=+70.0°C carga=8.00
+16:31:23 cpu=+76.5°C gpu=+69.0°C carga=8.00
+16:31:33 cpu=+77.0°C gpu=+69.0°C carga=8.08
+16:31:43 cpu=+76.9°C gpu=+68.0°C carga=8.06
+16:31:53 cpu=+76.2°C gpu=+69.0°C carga=8.05
+16:32:03 cpu=+76.5°C gpu=+69.0°C carga=8.05
+16:32:13 cpu=+77.0°C gpu=+69.0°C carga=8.12
+16:32:24 cpu=+77.0°C gpu=+69.0°C carga=8.18
+16:32:34 cpu=+77.0°C gpu=+69.0°C carga=8.15
+16:32:44 cpu=+77.6°C gpu=+68.0°C carga=8.13
+16:32:54 cpu=+77.4°C gpu=+69.0°C carga=8.11
+16:33:05 cpu=+78.0°C gpu=+69.0°C carga=8.09
+16:33:15 cpu=+77.9°C gpu=+69.0°C carga=8.08
+16:33:25 cpu=+78.5°C gpu=+69.0°C carga=8.15
+16:33:35 cpu=+77.4°C gpu=+69.0°C carga=8.34
+16:33:45 cpu=+78.1°C gpu=+69.0°C carga=8.29
+16:33:55 cpu=+77.9°C gpu=+69.0°C carga=8.24
+16:34:06 cpu=+77.0°C gpu=+69.0°C carga=8.21
+16:34:16 cpu=+78.2°C gpu=+69.0°C carga=8.17
+16:34:26 cpu=+78.2°C gpu=+70.0°C carga=8.15
+16:34:36 cpu=+88.0°C gpu=+72.0°C carga=7.27
+16:34:47 cpu=+90.0°C gpu=+71.0°C carga=6.30
+16:34:57 cpu=+89.4°C gpu=+70.0°C carga=5.78
+16:35:07 cpu=+82.4°C gpu=+71.0°C carga=5.19
+16:35:17 cpu=+85.2°C gpu=+71.0°C carga=4.79
+16:35:27 cpu=+85.5°C gpu=+71.0°C carga=4.67
+16:35:37 cpu=+86.9°C gpu=+70.0°C carga=4.40
+16:35:47 cpu=+83.1°C gpu=+71.0°C carga=3.96
+16:35:57 cpu=+83.0°C gpu=+71.0°C carga=3.75
+16:36:08 cpu=+84.4°C gpu=+71.0°C carga=3.79
+16:36:18 cpu=+83.6°C gpu=+70.0°C carga=3.36
+16:36:28 cpu=+84.9°C gpu=+70.0°C carga=3.31
+16:36:38 cpu=+84.2°C gpu=+70.0°C carga=3.50
+16:36:48 cpu=+85.0°C gpu=+71.0°C carga=3.65
+16:36:58 cpu=+84.5°C gpu=+71.0°C carga=3.48
+16:37:09 cpu=+80.0°C gpu=+69.0°C carga=3.57
+16:37:19 cpu=+87.8°C gpu=+71.0°C carga=6.17
+16:37:29 cpu=+88.2°C gpu=+71.0°C carga=5.53
+16:37:39 cpu=+88.0°C gpu=+71.0°C carga=4.99
+16:37:50 cpu=+88.1°C gpu=+71.0°C carga=4.53
+16:38:00 cpu=+88.2°C gpu=+70.0°C carga=4.14
+16:38:10 cpu=+77.9°C gpu=+69.0°C carga=4.06
+16:38:20 cpu=+76.9°C gpu=+68.0°C carga=4.66
+16:38:30 cpu=+76.9°C gpu=+69.0°C carga=5.18
+16:38:40 cpu=+76.9°C gpu=+69.0°C carga=5.87
+16:38:50 cpu=+76.6°C gpu=+68.0°C carga=6.20
+16:39:00 cpu=+77.0°C gpu=+69.0°C carga=6.48
+16:39:10 cpu=+77.4°C gpu=+69.0°C carga=6.41
+16:39:20 cpu=+77.1°C gpu=+69.0°C carga=6.43
+16:39:30 cpu=+77.0°C gpu=+69.0°C carga=6.67
+16:39:40 cpu=+76.9°C gpu=+68.0°C carga=6.88
+16:39:50 cpu=+76.8°C gpu=+69.0°C carga=7.05
+16:40:00 cpu=+76.8°C gpu=+69.0°C carga=7.34
+16:40:10 cpu=+76.9°C gpu=+69.0°C carga=7.45
+16:40:21 cpu=+77.5°C gpu=+69.0°C carga=7.53
+16:40:31 cpu=+77.4°C gpu=+69.0°C carga=7.60
+16:40:41 cpu=+77.2°C gpu=+69.0°C carga=7.83
+16:40:51 cpu=+76.9°C gpu=+69.0°C carga=7.85
+16:41:01 cpu=+77.2°C gpu=+68.0°C carga=7.88
+16:41:11 cpu=+76.9°C gpu=+68.0°C carga=7.90
+16:41:21 cpu=+76.8°C gpu=+69.0°C carga=8.15
+16:41:31 cpu=+77.1°C gpu=+69.0°C carga=8.13
+16:41:41 cpu=+82.5°C gpu=+70.0°C carga=7.79
+16:41:51 cpu=+77.0°C gpu=+69.0°C carga=7.53
+16:42:01 cpu=+77.2°C gpu=+70.0°C carga=7.60
+16:42:12 cpu=+77.4°C gpu=+69.0°C carga=7.66
+16:42:22 cpu=+77.5°C gpu=+69.0°C carga=7.25
+16:42:32 cpu=+77.6°C gpu=+69.0°C carga=6.68
+16:42:42 cpu=+77.0°C gpu=+69.0°C carga=6.66
+16:42:53 cpu=+76.9°C gpu=+69.0°C carga=6.58
+16:43:03 cpu=+77.8°C gpu=+68.0°C carga=6.03
+16:43:13 cpu=+78.0°C gpu=+68.0°C carga=5.65
+16:43:23 cpu=+77.9°C gpu=+70.0°C carga=5.71
+16:43:33 cpu=+77.8°C gpu=+70.0°C carga=5.75
+16:43:43 cpu=+77.9°C gpu=+69.0°C carga=5.64
+16:43:53 cpu=+77.5°C gpu=+70.0°C carga=5.08
+16:44:03 cpu=+78.5°C gpu=+69.0°C carga=5.39
+16:44:14 cpu=+77.9°C gpu=+69.0°C carga=5.40
+16:44:24 cpu=+77.9°C gpu=+69.0°C carga=5.34
+16:44:34 cpu=+78.1°C gpu=+69.0°C carga=5.22
+16:44:44 cpu=+78.4°C gpu=+69.0°C carga=4.80
+16:44:55 cpu=+78.1°C gpu=+68.0°C carga=4.52
+16:45:05 cpu=+78.1°C gpu=+69.0°C carga=4.67
+16:45:15 cpu=+78.1°C gpu=+69.0°C carga=4.73
+16:45:25 cpu=+77.9°C gpu=+70.0°C carga=4.56
+16:45:35 cpu=+78.6°C gpu=+69.0°C carga=4.70
+16:45:45 cpu=+79.5°C gpu=+69.0°C carga=4.97
+16:45:55 cpu=+77.9°C gpu=+69.0°C carga=4.75
+16:46:05 cpu=+77.5°C gpu=+68.0°C carga=4.40
+16:46:15 cpu=+77.6°C gpu=+69.0°C carga=4.33
+16:46:25 cpu=+78.9°C gpu=+69.0°C carga=4.60
+16:46:36 cpu=+79.1°C gpu=+69.0°C carga=4.66
+16:46:46 cpu=+78.0°C gpu=+69.0°C carga=4.57
+16:46:56 cpu=+79.0°C gpu=+69.0°C carga=4.48
+16:47:06 cpu=+78.9°C gpu=+70.0°C carga=4.56
+16:47:16 cpu=+77.8°C gpu=+69.0°C carga=4.16
+16:47:27 cpu=+78.0°C gpu=+70.0°C carga=4.06
+16:47:37 cpu=+77.9°C gpu=+70.0°C carga=4.13
+16:47:47 cpu=+78.4°C gpu=+70.0°C carga=4.12
+16:47:57 cpu=+78.1°C gpu=+70.0°C carga=3.79
+16:48:07 cpu=+79.6°C gpu=+69.0°C carga=4.20
+16:48:17 cpu=+78.8°C gpu=+69.0°C carga=4.32
+16:48:27 cpu=+79.9°C gpu=+69.0°C carga=4.28
+16:48:37 cpu=+77.6°C gpu=+70.0°C carga=4.47
+16:48:48 cpu=+77.6°C gpu=+69.0°C carga=4.55
+16:48:58 cpu=+78.8°C gpu=+69.0°C carga=4.78
+16:49:08 cpu=+79.0°C gpu=+69.0°C carga=4.65
+16:49:18 cpu=+78.2°C gpu=+69.0°C carga=4.48
+16:49:29 cpu=+79.9°C gpu=+69.0°C carga=4.78
+16:49:39 cpu=+78.4°C gpu=+69.0°C carga=4.76
+16:49:49 cpu=+78.9°C gpu=+69.0°C carga=4.65
+16:49:59 cpu=+78.1°C gpu=+68.0°C carga=4.78
+16:50:09 cpu=+79.1°C gpu=+69.0°C carga=4.51
+16:50:19 cpu=+77.8°C gpu=+70.0°C carga=4.37
+16:50:29 cpu=+78.9°C gpu=+70.0°C carga=4.54
+16:50:39 cpu=+79.4°C gpu=+70.0°C carga=4.39
+16:50:50 cpu=+80.0°C gpu=+70.0°C carga=4.72
+16:51:00 cpu=+78.5°C gpu=+70.0°C carga=4.92
+16:51:10 cpu=+78.9°C gpu=+70.0°C carga=5.08
+16:51:20 cpu=+78.0°C gpu=+70.0°C carga=4.83
+16:51:30 cpu=+77.9°C gpu=+70.0°C carga=4.71
+16:51:40 cpu=+77.9°C gpu=+70.0°C carga=4.61
+16:51:50 cpu=+79.9°C gpu=+70.0°C carga=4.38
+16:52:00 cpu=+78.9°C gpu=+69.0°C carga=4.48
+16:52:10 cpu=+78.4°C gpu=+69.0°C carga=4.79
+16:52:20 cpu=+78.5°C gpu=+69.0°C carga=4.68
+16:52:30 cpu=+79.5°C gpu=+70.0°C carga=4.57
+16:52:40 cpu=+78.2°C gpu=+70.0°C carga=4.71
+16:52:50 cpu=+79.2°C gpu=+69.0°C carga=4.83
+16:53:00 cpu=+78.2°C gpu=+70.0°C carga=4.69
+16:53:11 cpu=+78.8°C gpu=+70.0°C carga=4.52
+16:53:21 cpu=+78.1°C gpu=+70.0°C carga=4.91
+16:53:31 cpu=+78.8°C gpu=+70.0°C carga=4.92
+16:53:41 cpu=+79.4°C gpu=+69.0°C carga=4.86
+16:53:51 cpu=+82.0°C gpu=+71.0°C carga=4.41
+16:54:01 cpu=+79.4°C gpu=+69.0°C carga=4.75
+16:54:11 cpu=+77.8°C gpu=+70.0°C carga=5.25
+16:54:21 cpu=+77.8°C gpu=+69.0°C carga=5.67
+16:54:31 cpu=+75.8°C gpu=+69.0°C carga=6.03
+16:54:41 cpu=+75.8°C gpu=+69.0°C carga=6.33
+16:54:51 cpu=+76.2°C gpu=+69.0°C carga=6.59
+16:55:01 cpu=+76.4°C gpu=+69.0°C carga=6.88
+16:55:11 cpu=+76.4°C gpu=+69.0°C carga=7.05
+16:55:22 cpu=+76.5°C gpu=+69.0°C carga=7.20
+16:55:32 cpu=+76.4°C gpu=+69.0°C carga=7.32
+16:55:42 cpu=+76.5°C gpu=+70.0°C carga=7.50
+16:55:53 cpu=+76.8°C gpu=+70.0°C carga=7.66
+16:56:03 cpu=+76.6°C gpu=+69.0°C carga=7.79
+16:56:13 cpu=+76.6°C gpu=+69.0°C carga=7.82
+16:56:23 cpu=+76.8°C gpu=+70.0°C carga=7.85
+16:56:33 cpu=+77.8°C gpu=+70.0°C carga=7.95
+16:56:43 cpu=+78.0°C gpu=+70.0°C carga=7.96
+16:56:54 cpu=+77.4°C gpu=+69.0°C carga=7.97
+16:57:04 cpu=+76.8°C gpu=+70.0°C carga=8.04
+16:57:14 cpu=+76.4°C gpu=+69.0°C carga=8.04
+16:57:24 cpu=+76.8°C gpu=+70.0°C carga=8.03
+16:57:35 cpu=+77.0°C gpu=+69.0°C carga=8.03
+16:57:45 cpu=+76.9°C gpu=+69.0°C carga=8.02
+16:57:55 cpu=+76.5°C gpu=+70.0°C carga=8.02
+16:58:05 cpu=+76.4°C gpu=+70.0°C carga=8.30
+16:58:15 cpu=+76.8°C gpu=+70.0°C carga=8.25
+16:58:26 cpu=+77.2°C gpu=+70.0°C carga=8.21
+16:58:36 cpu=+79.4°C gpu=+70.0°C carga=8.18
+16:58:46 cpu=+77.9°C gpu=+70.0°C carga=8.15
+16:58:57 cpu=+78.1°C gpu=+70.0°C carga=8.20
+16:59:07 cpu=+77.4°C gpu=+70.0°C carga=8.41
+16:59:17 cpu=+77.2°C gpu=+70.0°C carga=8.35
+16:59:27 cpu=+76.8°C gpu=+70.0°C carga=8.29
+16:59:37 cpu=+77.1°C gpu=+70.0°C carga=8.25
+16:59:47 cpu=+77.5°C gpu=+69.0°C carga=8.21
+16:59:58 cpu=+78.4°C gpu=+70.0°C carga=8.18
+17:00:08 cpu=+77.5°C gpu=+70.0°C carga=8.15
+17:00:18 cpu=+78.1°C gpu=+70.0°C carga=8.13
+17:00:29 cpu=+77.5°C gpu=+70.0°C carga=8.18
+17:00:39 cpu=+77.6°C gpu=+70.0°C carga=8.15
+17:00:49 cpu=+77.4°C gpu=+70.0°C carga=8.28
+17:00:59 cpu=+77.4°C gpu=+70.0°C carga=8.24
+17:01:09 cpu=+77.5°C gpu=+70.0°C carga=8.20
+17:01:20 cpu=+78.0°C gpu=+71.0°C carga=8.17
+17:01:30 cpu=+77.0°C gpu=+70.0°C carga=8.30
+17:01:40 cpu=+77.0°C gpu=+69.0°C carga=8.25
+17:01:50 cpu=+76.9°C gpu=+69.0°C carga=8.29
+17:02:00 cpu=+77.1°C gpu=+70.0°C carga=8.24
+17:02:10 cpu=+77.5°C gpu=+70.0°C carga=8.20
+17:02:20 cpu=+77.2°C gpu=+69.0°C carga=8.32
+17:02:30 cpu=+77.2°C gpu=+70.0°C carga=8.35
+17:02:40 cpu=+77.2°C gpu=+71.0°C carga=8.54
+17:02:50 cpu=+77.0°C gpu=+71.0°C carga=8.45
+17:03:01 cpu=+78.2°C gpu=+71.0°C carga=8.38
+17:03:11 cpu=+79.0°C gpu=+70.0°C carga=8.32
+17:03:21 cpu=+78.4°C gpu=+70.0°C carga=8.35
+17:03:31 cpu=+78.4°C gpu=+70.0°C carga=8.37
+17:03:41 cpu=+77.6°C gpu=+70.0°C carga=8.31
+17:03:51 cpu=+77.6°C gpu=+70.0°C carga=8.26
+17:04:01 cpu=+77.8°C gpu=+70.0°C carga=8.22
+17:04:11 cpu=+77.8°C gpu=+70.0°C carga=8.27
+17:04:21 cpu=+77.6°C gpu=+69.0°C carga=8.23
+17:04:31 cpu=+77.5°C gpu=+70.0°C carga=8.27
+17:04:41 cpu=+77.4°C gpu=+70.0°C carga=8.23
+17:04:51 cpu=+78.0°C gpu=+70.0°C carga=8.19
+17:05:01 cpu=+78.1°C gpu=+70.0°C carga=8.16
+17:05:12 cpu=+77.9°C gpu=+71.0°C carga=8.14
+17:05:22 cpu=+78.2°C gpu=+69.0°C carga=8.35
+17:05:32 cpu=+78.9°C gpu=+71.0°C carga=8.38
+17:05:42 cpu=+77.8°C gpu=+70.0°C carga=8.32
+17:05:52 cpu=+78.0°C gpu=+70.0°C carga=8.27
+17:06:02 cpu=+77.6°C gpu=+70.0°C carga=8.23
+17:06:13 cpu=+78.2°C gpu=+70.0°C carga=8.19
+17:06:23 cpu=+78.2°C gpu=+70.0°C carga=8.16
+17:06:33 cpu=+77.8°C gpu=+71.0°C carga=8.14
+17:06:43 cpu=+78.2°C gpu=+70.0°C carga=8.20
+17:06:54 cpu=+78.8°C gpu=+70.0°C carga=8.16
+17:07:04 cpu=+79.0°C gpu=+71.0°C carga=8.38
+17:07:14 cpu=+78.2°C gpu=+70.0°C carga=8.32
+17:07:24 cpu=+78.4°C gpu=+70.0°C carga=8.27
+17:07:34 cpu=+78.2°C gpu=+70.0°C carga=8.23
+17:07:44 cpu=+77.6°C gpu=+70.0°C carga=8.19
+17:07:54 cpu=+77.6°C gpu=+70.0°C carga=8.24
+17:08:05 cpu=+77.9°C gpu=+70.0°C carga=8.21
+17:08:15 cpu=+78.0°C gpu=+70.0°C carga=8.17
+17:08:25 cpu=+78.1°C gpu=+70.0°C carga=8.21
+17:08:35 cpu=+78.2°C gpu=+70.0°C carga=8.18
+=== nuevo arranque Sun Dec 20 17:44:43 CST 2026 ===
+17:44:43 cpu=+46.2°C gpu=+46.0°C carga=0.68 mhz=1472 libre=11442MB
+17:44:53 cpu=+47.0°C gpu=+46.0°C carga=0.89 mhz=1872 libre=11177MB
+17:45:03 cpu=+49.8°C gpu=+47.0°C carga=0.91 mhz=1296 libre=11150MB
+17:45:13 cpu=+52.2°C gpu=+48.0°C carga=1.15 mhz=1320 libre=11138MB
+17:45:24 cpu=+53.1°C gpu=+49.0°C carga=1.13 mhz=1354 libre=11151MB
+17:45:34 cpu=+53.5°C gpu=+51.0°C carga=1.11 mhz=1742 libre=10948MB
+17:45:44 cpu=+58.5°C gpu=+54.0°C carga=1.55 mhz=1914 libre=10959MB
+17:45:54 cpu=+60.2°C gpu=+55.0°C carga=2.26 mhz=2539 libre=10993MB
+17:46:04 cpu=+60.1°C gpu=+56.0°C carga=2.52 mhz=1675 libre=10961MB
+17:46:14 cpu=+60.2°C gpu=+55.0°C carga=2.83 mhz=1931 libre=10959MB
+17:46:24 cpu=+60.1°C gpu=+55.0°C carga=3.09 mhz=2301 libre=10951MB
+17:46:34 cpu=+60.2°C gpu=+56.0°C carga=3.30 mhz=1497 libre=10930MB
+17:46:45 cpu=+60.6°C gpu=+56.0°C carga=3.49 mhz=1852 libre=10916MB
+17:46:55 cpu=+60.9°C gpu=+56.0°C carga=3.57 mhz=1996 libre=10942MB
+17:47:05 cpu=+61.2°C gpu=+57.0°C carga=3.63 mhz=1709 libre=10911MB
+17:47:15 cpu=+61.5°C gpu=+57.0°C carga=3.77 mhz=2243 libre=10927MB
+17:47:25 cpu=+61.5°C gpu=+57.0°C carga=3.88 mhz=1814 libre=10914MB
+17:47:36 cpu=+61.5°C gpu=+57.0°C carga=3.90 mhz=1853 libre=10922MB
+17:47:46 cpu=+61.5°C gpu=+57.0°C carga=3.92 mhz=1884 libre=10915MB
+17:47:56 cpu=+60.9°C gpu=+57.0°C carga=3.93 mhz=1562 libre=10909MB
+17:48:06 cpu=+61.1°C gpu=+58.0°C carga=3.94 mhz=1655 libre=10911MB
+17:48:17 cpu=+61.2°C gpu=+57.0°C carga=3.95 mhz=1843 libre=10899MB
+17:48:27 cpu=+61.4°C gpu=+57.0°C carga=3.96 mhz=1549 libre=10910MB
+17:48:37 cpu=+61.5°C gpu=+58.0°C carga=4.04 mhz=1841 libre=10885MB
+17:48:48 cpu=+61.8°C gpu=+58.0°C carga=3.80 mhz=1732 libre=10865MB
+17:48:58 cpu=+61.8°C gpu=+58.0°C carga=3.83 mhz=1541 libre=10868MB
+17:49:08 cpu=+61.9°C gpu=+58.0°C carga=3.86 mhz=1638 libre=10876MB
+17:49:18 cpu=+61.9°C gpu=+58.0°C carga=4.03 mhz=2024 libre=10873MB
+17:49:28 cpu=+61.5°C gpu=+57.0°C carga=4.03 mhz=1832 libre=10876MB
+17:49:38 cpu=+61.4°C gpu=+58.0°C carga=4.02 mhz=2317 libre=10850MB
+17:49:48 cpu=+61.4°C gpu=+58.0°C carga=4.17 mhz=1810 libre=10867MB
+17:49:59 cpu=+61.8°C gpu=+58.0°C carga=4.14 mhz=1771 libre=10860MB
+17:50:09 cpu=+62.1°C gpu=+58.0°C carga=4.26 mhz=1743 libre=10914MB
+17:50:19 cpu=+63.1°C gpu=+58.0°C carga=4.22 mhz=1844 libre=10904MB
+17:50:30 cpu=+63.1°C gpu=+58.0°C carga=4.19 mhz=1711 libre=10921MB
+17:50:40 cpu=+63.1°C gpu=+58.0°C carga=4.16 mhz=1579 libre=10923MB
+17:50:50 cpu=+63.2°C gpu=+58.0°C carga=4.13 mhz=1672 libre=10922MB
+17:51:00 cpu=+63.0°C gpu=+59.0°C carga=4.11 mhz=1784 libre=10945MB
+17:51:10 cpu=+63.5°C gpu=+58.0°C carga=4.17 mhz=1606 libre=10940MB
+17:51:21 cpu=+63.4°C gpu=+58.0°C carga=4.14 mhz=2013 libre=10944MB
+17:51:31 cpu=+63.4°C gpu=+59.0°C carga=4.12 mhz=1849 libre=10936MB
+17:51:41 cpu=+63.5°C gpu=+58.0°C carga=4.10 mhz=1573 libre=10940MB
+17:51:51 cpu=+63.4°C gpu=+59.0°C carga=4.08 mhz=1739 libre=10943MB
+17:52:01 cpu=+63.1°C gpu=+59.0°C carga=4.07 mhz=1689 libre=10941MB
+17:52:11 cpu=+62.8°C gpu=+58.0°C carga=4.13 mhz=1765 libre=10890MB
+17:52:21 cpu=+62.8°C gpu=+58.0°C carga=4.19 mhz=2034 libre=10885MB
+17:52:31 cpu=+62.8°C gpu=+59.0°C carga=4.23 mhz=1751 libre=10896MB
+17:52:41 cpu=+62.8°C gpu=+59.0°C carga=4.05 mhz=1893 libre=10872MB
+17:52:51 cpu=+62.8°C gpu=+59.0°C carga=4.04 mhz=1944 libre=10890MB
+17:53:02 cpu=+62.9°C gpu=+59.0°C carga=4.03 mhz=1684 libre=10891MB
+17:53:12 cpu=+62.8°C gpu=+59.0°C carga=4.03 mhz=1786 libre=10876MB
+17:53:22 cpu=+62.9°C gpu=+59.0°C carga=4.10 mhz=1923 libre=10880MB
+17:53:32 cpu=+63.1°C gpu=+59.0°C carga=4.09 mhz=1819 libre=10915MB
+17:53:42 cpu=+63.2°C gpu=+59.0°C carga=4.07 mhz=1753 libre=10923MB
+17:53:52 cpu=+64.0°C gpu=+59.0°C carga=4.06 mhz=1756 libre=10928MB
+17:54:02 cpu=+64.1°C gpu=+59.0°C carga=4.05 mhz=1542 libre=10905MB
+17:54:12 cpu=+64.0°C gpu=+59.0°C carga=4.04 mhz=1761 libre=10909MB
+17:54:22 cpu=+63.9°C gpu=+60.0°C carga=4.04 mhz=1839 libre=10923MB
+17:54:32 cpu=+63.9°C gpu=+59.0°C carga=4.03 mhz=1627 libre=10923MB
+17:54:42 cpu=+64.1°C gpu=+60.0°C carga=4.11 mhz=1579 libre=10929MB
+17:54:52 cpu=+64.0°C gpu=+59.0°C carga=4.16 mhz=1784 libre=10919MB
+17:55:02 cpu=+64.0°C gpu=+59.0°C carga=4.14 mhz=1668 libre=10917MB
+17:55:13 cpu=+64.0°C gpu=+60.0°C carga=4.19 mhz=1626 libre=10916MB
+17:55:23 cpu=+63.4°C gpu=+60.0°C carga=4.16 mhz=1902 libre=10875MB
+17:55:33 cpu=+63.5°C gpu=+60.0°C carga=4.13 mhz=1745 libre=10867MB
+17:55:43 cpu=+63.5°C gpu=+59.0°C carga=4.11 mhz=2553 libre=10877MB
+17:55:53 cpu=+63.6°C gpu=+59.0°C carga=4.10 mhz=1769 libre=10903MB
+17:56:03 cpu=+63.6°C gpu=+59.0°C carga=4.24 mhz=1738 libre=10915MB
+17:56:14 cpu=+64.4°C gpu=+60.0°C carga=4.20 mhz=1486 libre=10919MB
+17:56:24 cpu=+64.6°C gpu=+60.0°C carga=4.24 mhz=1574 libre=10928MB
+17:56:34 cpu=+64.8°C gpu=+60.0°C carga=4.20 mhz=1614 libre=10912MB
+17:56:44 cpu=+65.2°C gpu=+60.0°C carga=4.17 mhz=1781 libre=10916MB
+17:56:55 cpu=+64.9°C gpu=+60.0°C carga=4.14 mhz=1953 libre=10920MB
+17:57:05 cpu=+64.5°C gpu=+59.0°C carga=4.12 mhz=1492 libre=10920MB
+17:57:15 cpu=+63.9°C gpu=+59.0°C carga=4.10 mhz=1533 libre=10906MB
+17:57:25 cpu=+63.9°C gpu=+59.0°C carga=4.09 mhz=1603 libre=10909MB
+17:57:35 cpu=+64.2°C gpu=+59.0°C carga=4.07 mhz=2095 libre=10925MB
+17:57:46 cpu=+64.4°C gpu=+59.0°C carga=4.13 mhz=1565 libre=10925MB
+17:57:56 cpu=+64.5°C gpu=+60.0°C carga=4.11 mhz=1609 libre=10915MB
+17:58:06 cpu=+64.6°C gpu=+60.0°C carga=4.18 mhz=1505 libre=10919MB
+17:58:17 cpu=+64.9°C gpu=+60.0°C carga=4.15 mhz=1787 libre=10922MB
+17:58:27 cpu=+65.0°C gpu=+60.0°C carga=4.12 mhz=2400 libre=10923MB
+17:58:37 cpu=+64.5°C gpu=+60.0°C carga=4.27 mhz=1666 libre=10919MB
+17:58:47 cpu=+63.9°C gpu=+59.0°C carga=4.22 mhz=1923 libre=10922MB
+17:58:58 cpu=+63.4°C gpu=+59.0°C carga=4.19 mhz=1794 libre=10914MB
+17:59:08 cpu=+63.2°C gpu=+59.0°C carga=4.16 mhz=1651 libre=10876MB
+17:59:18 cpu=+63.5°C gpu=+59.0°C carga=4.13 mhz=1806 libre=10859MB
+17:59:28 cpu=+63.8°C gpu=+59.0°C carga=4.27 mhz=1610 libre=10866MB
+17:59:38 cpu=+63.9°C gpu=+59.0°C carga=4.38 mhz=1812 libre=10876MB
+17:59:48 cpu=+64.0°C gpu=+60.0°C carga=4.40 mhz=1860 libre=10882MB
+17:59:59 cpu=+64.2°C gpu=+60.0°C carga=4.34 mhz=1745 libre=10874MB
+18:00:09 cpu=+64.4°C gpu=+60.0°C carga=4.29 mhz=1716 libre=10872MB
+18:00:19 cpu=+64.6°C gpu=+60.0°C carga=4.45 mhz=1495 libre=10867MB
+18:00:29 cpu=+64.5°C gpu=+60.0°C carga=4.38 mhz=1509 libre=10866MB
+18:00:40 cpu=+65.1°C gpu=+60.0°C carga=4.32 mhz=1620 libre=10876MB
+18:00:50 cpu=+64.8°C gpu=+60.0°C carga=4.27 mhz=1676 libre=10876MB
+18:01:00 cpu=+64.2°C gpu=+60.0°C carga=4.38 mhz=2336 libre=10882MB
+18:01:10 cpu=+63.6°C gpu=+59.0°C carga=4.32 mhz=1636 libre=10885MB
+18:01:20 cpu=+63.2°C gpu=+59.0°C carga=4.27 mhz=1601 libre=10885MB
+18:01:31 cpu=+63.4°C gpu=+58.0°C carga=4.23 mhz=1738 libre=10877MB
+18:01:41 cpu=+63.5°C gpu=+59.0°C carga=4.19 mhz=1847 libre=10879MB
+18:01:51 cpu=+63.6°C gpu=+60.0°C carga=4.24 mhz=1711 libre=10884MB
+18:02:01 cpu=+64.2°C gpu=+59.0°C carga=4.20 mhz=1738 libre=10909MB
+18:02:11 cpu=+64.9°C gpu=+60.0°C carga=4.03 mhz=1640 libre=10915MB
+18:02:21 cpu=+64.9°C gpu=+60.0°C carga=4.02 mhz=1595 libre=10916MB
+18:02:31 cpu=+65.2°C gpu=+61.0°C carga=4.02 mhz=1989 libre=10915MB
+18:02:41 cpu=+64.8°C gpu=+60.0°C carga=4.01 mhz=1577 libre=10915MB
+18:02:51 cpu=+64.4°C gpu=+59.0°C carga=4.01 mhz=1784 libre=10908MB
+18:03:01 cpu=+63.6°C gpu=+59.0°C carga=4.01 mhz=1707 libre=10895MB
+18:03:12 cpu=+64.0°C gpu=+59.0°C carga=4.01 mhz=1554 libre=10903MB
+18:03:22 cpu=+64.0°C gpu=+59.0°C carga=4.09 mhz=1575 libre=10917MB
+18:03:32 cpu=+64.0°C gpu=+59.0°C carga=4.07 mhz=1890 libre=10916MB
+18:03:42 cpu=+64.4°C gpu=+59.0°C carga=4.06 mhz=1715 libre=10917MB
+18:03:52 cpu=+64.4°C gpu=+60.0°C carga=4.05 mhz=1873 libre=10912MB
+18:04:02 cpu=+64.6°C gpu=+60.0°C carga=4.04 mhz=2174 libre=10915MB
+18:04:12 cpu=+64.5°C gpu=+59.0°C carga=3.80 mhz=1710 libre=10911MB
+18:04:22 cpu=+64.2°C gpu=+60.0°C carga=3.83 mhz=1750 libre=10919MB
+18:04:32 cpu=+64.4°C gpu=+60.0°C carga=3.85 mhz=1630 libre=10871MB
+18:04:42 cpu=+64.5°C gpu=+60.0°C carga=4.10 mhz=1795 libre=10872MB
+18:04:52 cpu=+64.6°C gpu=+60.0°C carga=4.08 mhz=1888 libre=10867MB
+18:05:02 cpu=+64.5°C gpu=+60.0°C carga=4.07 mhz=1745 libre=10864MB
+18:05:13 cpu=+64.8°C gpu=+60.0°C carga=4.06 mhz=1770 libre=10869MB
+18:05:23 cpu=+64.8°C gpu=+60.0°C carga=4.05 mhz=2623 libre=10874MB
+18:05:33 cpu=+64.9°C gpu=+60.0°C carga=4.11 mhz=1606 libre=10876MB
+18:05:43 cpu=+64.8°C gpu=+60.0°C carga=4.10 mhz=1651 libre=10914MB
+18:05:53 cpu=+64.8°C gpu=+60.0°C carga=4.16 mhz=1850 libre=10920MB
+18:06:04 cpu=+64.8°C gpu=+60.0°C carga=4.14 mhz=1603 libre=10924MB
+18:06:14 cpu=+64.8°C gpu=+60.0°C carga=4.12 mhz=1612 libre=10916MB
+18:06:24 cpu=+64.6°C gpu=+60.0°C carga=4.22 mhz=1735 libre=10913MB
+18:06:35 cpu=+65.4°C gpu=+61.0°C carga=4.19 mhz=1653 libre=10923MB
+18:06:45 cpu=+65.0°C gpu=+60.0°C carga=4.16 mhz=1557 libre=10923MB
+18:06:55 cpu=+64.6°C gpu=+59.0°C carga=4.14 mhz=1498 libre=10917MB
+18:07:05 cpu=+64.0°C gpu=+59.0°C carga=4.27 mhz=1843 libre=10921MB
+18:07:15 cpu=+63.6°C gpu=+59.0°C carga=4.23 mhz=2045 libre=10918MB
+18:07:25 cpu=+63.5°C gpu=+59.0°C carga=4.20 mhz=1703 libre=10920MB
+18:07:35 cpu=+63.9°C gpu=+59.0°C carga=4.16 mhz=1605 libre=10927MB
+18:07:46 cpu=+64.0°C gpu=+59.0°C carga=4.14 mhz=1904 libre=10924MB
+18:07:56 cpu=+64.2°C gpu=+60.0°C carga=4.12 mhz=1684 libre=10921MB
+18:08:06 cpu=+64.2°C gpu=+60.0°C carga=4.10 mhz=1833 libre=10918MB
+18:08:16 cpu=+64.2°C gpu=+60.0°C carga=4.08 mhz=1783 libre=10928MB
+18:08:27 cpu=+64.1°C gpu=+60.0°C carga=4.15 mhz=1599 libre=10881MB
+18:08:37 cpu=+64.1°C gpu=+60.0°C carga=4.13 mhz=2086 libre=10867MB
+18:08:47 cpu=+64.2°C gpu=+60.0°C carga=4.11 mhz=1743 libre=10869MB
+18:08:57 cpu=+64.4°C gpu=+60.0°C carga=4.09 mhz=1825 libre=10877MB
+18:09:07 cpu=+64.2°C gpu=+60.0°C carga=4.15 mhz=2193 libre=10887MB
+18:09:18 cpu=+64.2°C gpu=+60.0°C carga=4.13 mhz=1724 libre=10912MB
+18:09:28 cpu=+64.2°C gpu=+60.0°C carga=4.11 mhz=1846 libre=10918MB
+18:09:38 cpu=+65.2°C gpu=+61.0°C carga=4.09 mhz=1674 libre=10925MB
+18:09:48 cpu=+65.1°C gpu=+60.0°C carga=4.08 mhz=1912 libre=10923MB
+18:09:59 cpu=+65.5°C gpu=+60.0°C carga=4.38 mhz=1643 libre=10841MB
+18:10:09 cpu=+64.9°C gpu=+59.0°C carga=4.32 mhz=1691 libre=10837MB
+18:10:19 cpu=+64.6°C gpu=+60.0°C carga=4.27 mhz=1961 libre=10848MB
+18:10:29 cpu=+64.8°C gpu=+59.0°C carga=4.29 mhz=1795 libre=10846MB
+18:10:39 cpu=+64.4°C gpu=+59.0°C carga=4.24 mhz=1889 libre=10857MB
+18:10:49 cpu=+64.5°C gpu=+60.0°C carga=4.21 mhz=1878 libre=10849MB
+18:11:00 cpu=+65.2°C gpu=+60.0°C carga=4.17 mhz=1812 libre=10841MB
+18:11:10 cpu=+65.2°C gpu=+60.0°C carga=4.30 mhz=2223 libre=10844MB
+18:11:20 cpu=+65.5°C gpu=+60.0°C carga=4.25 mhz=1782 libre=10858MB
+18:11:30 cpu=+65.1°C gpu=+60.0°C carga=4.22 mhz=1839 libre=10864MB
+18:11:41 cpu=+65.1°C gpu=+60.0°C carga=4.18 mhz=1826 libre=10861MB
+18:11:51 cpu=+65.4°C gpu=+60.0°C carga=4.15 mhz=1644 libre=10850MB
+18:12:01 cpu=+65.2°C gpu=+60.0°C carga=4.13 mhz=1826 libre=10861MB
+18:12:11 cpu=+65.2°C gpu=+60.0°C carga=4.11 mhz=1672 libre=10858MB
+18:12:21 cpu=+65.0°C gpu=+60.0°C carga=4.17 mhz=1773 libre=10862MB
+18:12:31 cpu=+64.4°C gpu=+59.0°C carga=4.14 mhz=1809 libre=10859MB
+18:12:41 cpu=+64.1°C gpu=+59.0°C carga=4.12 mhz=1802 libre=10854MB
+18:12:51 cpu=+64.4°C gpu=+60.0°C carga=4.10 mhz=1876 libre=10820MB
+18:13:01 cpu=+64.6°C gpu=+60.0°C carga=4.08 mhz=1573 libre=10821MB
+18:13:11 cpu=+64.8°C gpu=+60.0°C carga=4.15 mhz=1991 libre=10811MB
+18:13:21 cpu=+64.9°C gpu=+60.0°C carga=4.13 mhz=1592 libre=10816MB
+18:13:31 cpu=+64.8°C gpu=+60.0°C carga=4.18 mhz=1795 libre=10810MB
+18:13:42 cpu=+64.6°C gpu=+60.0°C carga=4.15 mhz=1678 libre=10811MB
+18:13:52 cpu=+64.6°C gpu=+59.0°C carga=4.13 mhz=1878 libre=10799MB
+18:14:02 cpu=+64.8°C gpu=+60.0°C carga=4.11 mhz=1854 libre=10814MB
+18:14:12 cpu=+64.4°C gpu=+60.0°C carga=4.09 mhz=1828 libre=10826MB
+18:14:22 cpu=+64.5°C gpu=+60.0°C carga=4.08 mhz=1626 libre=10821MB
+18:14:32 cpu=+64.6°C gpu=+60.0°C carga=4.06 mhz=1745 libre=10827MB
+18:14:42 cpu=+64.5°C gpu=+60.0°C carga=4.20 mhz=1956 libre=10830MB
+18:14:52 cpu=+64.2°C gpu=+59.0°C carga=4.17 mhz=1794 libre=10822MB
+18:15:02 cpu=+64.4°C gpu=+60.0°C carga=4.14 mhz=1611 libre=10849MB
+18:15:12 cpu=+64.4°C gpu=+60.0°C carga=4.20 mhz=1732 libre=10856MB
+18:15:22 cpu=+64.2°C gpu=+59.0°C carga=4.17 mhz=2171 libre=10859MB
+18:15:32 cpu=+64.2°C gpu=+60.0°C carga=4.14 mhz=1647 libre=10860MB
+18:15:43 cpu=+64.2°C gpu=+60.0°C carga=4.12 mhz=2111 libre=10857MB
+18:15:53 cpu=+64.5°C gpu=+60.0°C carga=4.12 mhz=1791 libre=10892MB
+18:16:03 cpu=+64.2°C gpu=+60.0°C carga=4.10 mhz=1602 libre=10889MB
+18:16:13 cpu=+64.8°C gpu=+59.0°C carga=4.08 mhz=1595 libre=10881MB
+18:16:23 cpu=+64.6°C gpu=+60.0°C carga=4.07 mhz=1514 libre=10883MB
+18:16:33 cpu=+64.8°C gpu=+60.0°C carga=4.06 mhz=1747 libre=10898MB
+18:16:44 cpu=+65.1°C gpu=+60.0°C carga=4.05 mhz=1582 libre=10898MB
+18:16:54 cpu=+64.9°C gpu=+59.0°C carga=4.04 mhz=1918 libre=10902MB
+18:17:04 cpu=+64.5°C gpu=+59.0°C carga=4.03 mhz=1689 libre=10906MB
+18:17:14 cpu=+63.9°C gpu=+59.0°C carga=4.17 mhz=1681 libre=10903MB
+18:17:24 cpu=+63.5°C gpu=+59.0°C carga=4.15 mhz=1677 libre=10903MB
+18:17:35 cpu=+64.4°C gpu=+60.0°C carga=4.12 mhz=1736 libre=10907MB
+18:17:45 cpu=+64.8°C gpu=+60.0°C carga=4.10 mhz=1852 libre=10910MB
+18:17:55 cpu=+65.0°C gpu=+60.0°C carga=4.09 mhz=1451 libre=10903MB
+18:18:05 cpu=+65.0°C gpu=+60.0°C carga=4.07 mhz=1550 libre=10895MB
+18:18:16 cpu=+65.0°C gpu=+60.0°C carga=4.06 mhz=1579 libre=10902MB
+18:18:26 cpu=+64.9°C gpu=+60.0°C carga=4.13 mhz=1541 libre=10898MB
+18:18:36 cpu=+64.0°C gpu=+60.0°C carga=4.11 mhz=1815 libre=10904MB
+18:18:46 cpu=+63.4°C gpu=+59.0°C carga=4.09 mhz=1746 libre=10910MB
+18:18:56 cpu=+63.4°C gpu=+59.0°C carga=4.08 mhz=1790 libre=10907MB
+18:19:06 cpu=+63.9°C gpu=+59.0°C carga=4.07 mhz=1800 libre=10819MB
+18:19:17 cpu=+63.9°C gpu=+60.0°C carga=4.06 mhz=1489 libre=10848MB
+18:19:27 cpu=+64.2°C gpu=+60.0°C carga=4.05 mhz=1751 libre=10852MB
+18:19:37 cpu=+64.2°C gpu=+60.0°C carga=4.04 mhz=1819 libre=10850MB
+18:19:48 cpu=+64.8°C gpu=+60.0°C carga=4.11 mhz=1723 libre=10859MB
+18:19:58 cpu=+64.6°C gpu=+60.0°C carga=4.10 mhz=1786 libre=10863MB
+18:20:08 cpu=+64.5°C gpu=+60.0°C carga=4.08 mhz=2605 libre=10857MB
+18:20:19 cpu=+64.5°C gpu=+60.0°C carga=4.07 mhz=1754 libre=10853MB
+18:20:29 cpu=+64.9°C gpu=+61.0°C carga=4.06 mhz=1707 libre=10893MB
+18:20:39 cpu=+64.8°C gpu=+60.0°C carga=4.05 mhz=1600 libre=10882MB
+18:20:49 cpu=+64.8°C gpu=+60.0°C carga=4.04 mhz=1776 libre=10897MB
+18:20:59 cpu=+64.9°C gpu=+61.0°C carga=4.11 mhz=1620 libre=10908MB
+18:21:09 cpu=+64.6°C gpu=+60.0°C carga=4.17 mhz=1623 libre=10898MB
+18:21:19 cpu=+65.4°C gpu=+60.0°C carga=4.14 mhz=1821 libre=10894MB
+18:21:30 cpu=+65.1°C gpu=+59.0°C carga=4.12 mhz=1469 libre=10893MB
+18:21:40 cpu=+64.8°C gpu=+60.0°C carga=4.10 mhz=1666 libre=10905MB
+18:21:50 cpu=+64.1°C gpu=+59.0°C carga=4.08 mhz=1550 libre=10902MB
+18:22:01 cpu=+63.6°C gpu=+59.0°C carga=4.15 mhz=1620 libre=10902MB
+18:22:11 cpu=+63.8°C gpu=+59.0°C carga=4.28 mhz=1800 libre=10912MB
+18:22:21 cpu=+63.6°C gpu=+59.0°C carga=4.24 mhz=1846 libre=10890MB
+18:22:31 cpu=+64.2°C gpu=+59.0°C carga=4.20 mhz=2302 libre=10906MB
+18:22:41 cpu=+64.2°C gpu=+60.0°C carga=4.17 mhz=1570 libre=10911MB
+18:22:51 cpu=+64.2°C gpu=+60.0°C carga=4.14 mhz=1722 libre=10911MB
+18:23:01 cpu=+64.6°C gpu=+60.0°C carga=4.12 mhz=1789 libre=10904MB
+18:23:11 cpu=+64.4°C gpu=+60.0°C carga=4.10 mhz=1699 libre=10905MB
+18:23:21 cpu=+64.5°C gpu=+60.0°C carga=4.09 mhz=1738 libre=10906MB
+18:23:31 cpu=+64.6°C gpu=+60.0°C carga=4.15 mhz=1575 libre=10852MB
+18:23:41 cpu=+64.8°C gpu=+60.0°C carga=4.13 mhz=1901 libre=10858MB
+18:23:51 cpu=+64.8°C gpu=+60.0°C carga=4.11 mhz=1647 libre=10859MB
+18:24:02 cpu=+64.9°C gpu=+60.0°C carga=4.09 mhz=1501 libre=10865MB
+18:24:12 cpu=+64.6°C gpu=+60.0°C carga=4.16 mhz=1490 libre=10928MB
+18:24:22 cpu=+64.6°C gpu=+60.0°C carga=4.13 mhz=1898 libre=10930MB
+18:24:32 cpu=+64.6°C gpu=+60.0°C carga=4.11 mhz=1720 libre=10940MB
+18:24:42 cpu=+64.6°C gpu=+60.0°C carga=4.18 mhz=1865 libre=10934MB
+18:24:52 cpu=+62.8°C gpu=+59.0°C carga=4.39 mhz=1249 libre=10922MB
+18:25:02 cpu=+58.8°C gpu=+57.0°C carga=4.18 mhz=1116 libre=10933MB
+18:25:12 cpu=+57.4°C gpu=+56.0°C carga=3.99 mhz=1126 libre=10939MB
+18:25:22 cpu=+56.6°C gpu=+55.0°C carga=4.06 mhz=1264 libre=10949MB
+18:25:32 cpu=+56.5°C gpu=+56.0°C carga=3.83 mhz=1189 libre=10945MB
+18:25:42 cpu=+56.2°C gpu=+55.0°C carga=3.64 mhz=1173 libre=10939MB
+18:25:53 cpu=+55.9°C gpu=+55.0°C carga=3.52 mhz=1187 libre=10949MB
+18:26:03 cpu=+55.8°C gpu=+55.0°C carga=3.38 mhz=1306 libre=10942MB
+18:26:13 cpu=+55.8°C gpu=+55.0°C carga=3.47 mhz=1115 libre=10943MB
+18:26:23 cpu=+55.2°C gpu=+54.0°C carga=3.17 mhz=1079 libre=10923MB
+18:26:33 cpu=+55.1°C gpu=+54.0°C carga=3.05 mhz=1237 libre=10946MB
+18:26:43 cpu=+55.1°C gpu=+54.0°C carga=3.28 mhz=1312 libre=10945MB
+18:26:54 cpu=+54.9°C gpu=+54.0°C carga=3.23 mhz=939 libre=10956MB
+18:27:04 cpu=+54.6°C gpu=+54.0°C carga=3.11 mhz=1244 libre=10951MB
+18:27:14 cpu=+54.5°C gpu=+53.0°C carga=3.01 mhz=1120 libre=10938MB
+18:27:25 cpu=+54.6°C gpu=+54.0°C carga=2.94 mhz=1369 libre=10943MB
+18:27:35 cpu=+54.4°C gpu=+53.0°C carga=2.96 mhz=1236 libre=10947MB
+18:27:45 cpu=+54.0°C gpu=+53.0°C carga=3.02 mhz=1302 libre=10946MB
+18:27:55 cpu=+56.0°C gpu=+54.0°C carga=3.18 mhz=1685 libre=10941MB
+18:28:05 cpu=+54.0°C gpu=+53.0°C carga=3.08 mhz=938 libre=10945MB
+18:28:16 cpu=+54.1°C gpu=+53.0°C carga=2.98 mhz=1188 libre=10947MB
+18:28:26 cpu=+54.0°C gpu=+53.0°C carga=3.14 mhz=1448 libre=10940MB
+18:28:36 cpu=+53.8°C gpu=+53.0°C carga=2.81 mhz=1116 libre=10938MB
+18:28:47 cpu=+53.5°C gpu=+52.0°C carga=2.77 mhz=1243 libre=10945MB
+18:28:57 cpu=+53.5°C gpu=+52.0°C carga=2.96 mhz=1243 libre=10944MB
+18:29:07 cpu=+53.4°C gpu=+53.0°C carga=2.90 mhz=1251 libre=10947MB
+18:29:17 cpu=+53.4°C gpu=+53.0°C carga=2.84 mhz=1243 libre=10945MB
+18:29:27 cpu=+53.1°C gpu=+52.0°C carga=2.71 mhz=961 libre=10945MB
+18:29:38 cpu=+53.0°C gpu=+52.0°C carga=2.67 mhz=1248 libre=10943MB
+18:29:48 cpu=+53.0°C gpu=+52.0°C carga=2.95 mhz=1424 libre=10932MB
+18:29:58 cpu=+53.8°C gpu=+52.0°C carga=2.89 mhz=1733 libre=10939MB
+18:30:09 cpu=+53.1°C gpu=+52.0°C carga=2.75 mhz=1231 libre=10929MB
+18:30:19 cpu=+53.6°C gpu=+52.0°C carga=2.95 mhz=1184 libre=10949MB
+18:30:29 cpu=+53.1°C gpu=+52.0°C carga=3.04 mhz=1050 libre=10943MB
+18:30:39 cpu=+52.9°C gpu=+52.0°C carga=3.26 mhz=1484 libre=10928MB
+18:30:49 cpu=+52.9°C gpu=+52.0°C carga=3.69 mhz=1239 libre=10946MB
+18:31:00 cpu=+52.9°C gpu=+52.0°C carga=3.40 mhz=1095 libre=10950MB
+18:31:10 cpu=+52.6°C gpu=+52.0°C carga=3.18 mhz=1444 libre=10945MB
+18:31:20 cpu=+52.6°C gpu=+51.0°C carga=3.15 mhz=1182 libre=10946MB
+18:31:30 cpu=+52.8°C gpu=+51.0°C carga=3.06 mhz=1057 libre=10947MB
+18:31:41 cpu=+52.4°C gpu=+52.0°C carga=2.98 mhz=1128 libre=10947MB
+18:31:51 cpu=+52.2°C gpu=+52.0°C carga=2.97 mhz=1060 libre=10948MB
+18:32:01 cpu=+52.1°C gpu=+51.0°C carga=2.91 mhz=1365 libre=10936MB
+18:32:11 cpu=+52.5°C gpu=+51.0°C carga=2.93 mhz=1059 libre=10950MB
+18:32:21 cpu=+52.0°C gpu=+51.0°C carga=2.85 mhz=1366 libre=10939MB
+18:32:31 cpu=+52.0°C gpu=+51.0°C carga=2.79 mhz=1361 libre=10948MB
+18:32:41 cpu=+51.9°C gpu=+50.0°C carga=2.83 mhz=1173 libre=10943MB
+18:32:51 cpu=+51.9°C gpu=+51.0°C carga=2.84 mhz=1186 libre=10943MB
+18:33:01 cpu=+51.9°C gpu=+51.0°C carga=2.86 mhz=1306 libre=10940MB
+18:33:11 cpu=+51.9°C gpu=+51.0°C carga=2.81 mhz=1085 libre=10946MB
+18:33:22 cpu=+51.8°C gpu=+50.0°C carga=2.61 mhz=1126 libre=10947MB
+18:33:32 cpu=+51.6°C gpu=+51.0°C carga=2.66 mhz=1242 libre=10950MB
+18:33:42 cpu=+52.0°C gpu=+50.0°C carga=2.95 mhz=1185 libre=10946MB
+18:33:52 cpu=+52.0°C gpu=+50.0°C carga=2.89 mhz=1174 libre=10944MB
+18:34:02 cpu=+51.8°C gpu=+50.0°C carga=2.82 mhz=1249 libre=10949MB
+18:34:12 cpu=+51.9°C gpu=+51.0°C carga=2.78 mhz=1241 libre=10951MB
+18:34:22 cpu=+51.8°C gpu=+50.0°C carga=2.51 mhz=967 libre=10944MB
+18:34:32 cpu=+51.5°C gpu=+50.0°C carga=2.50 mhz=1185 libre=10958MB
+18:34:42 cpu=+51.5°C gpu=+50.0°C carga=2.59 mhz=1235 libre=10948MB
+18:34:53 cpu=+51.4°C gpu=+50.0°C carga=2.56 mhz=1059 libre=10935MB
+18:35:03 cpu=+51.4°C gpu=+51.0°C carga=2.54 mhz=1185 libre=10949MB
+18:35:13 cpu=+51.4°C gpu=+50.0°C carga=2.39 mhz=1541 libre=10946MB
+18:35:23 cpu=+51.4°C gpu=+50.0°C carga=2.49 mhz=1303 libre=10949MB
+18:35:33 cpu=+51.2°C gpu=+51.0°C carga=2.50 mhz=1060 libre=10959MB
+18:35:43 cpu=+51.5°C gpu=+50.0°C carga=2.50 mhz=1124 libre=10955MB
+18:35:53 cpu=+57.4°C gpu=+53.0°C carga=2.73 mhz=1975 libre=10940MB
+18:36:04 cpu=+58.6°C gpu=+54.0°C carga=3.00 mhz=1863 libre=10930MB
+18:36:14 cpu=+59.2°C gpu=+55.0°C carga=3.15 mhz=1578 libre=10917MB
+18:36:24 cpu=+59.6°C gpu=+55.0°C carga=3.28 mhz=1645 libre=10923MB
+18:36:34 cpu=+56.8°C gpu=+53.0°C carga=3.47 mhz=1367 libre=10929MB
+18:36:44 cpu=+53.9°C gpu=+53.0°C carga=3.48 mhz=1427 libre=10930MB
+18:36:54 cpu=+53.1°C gpu=+52.0°C carga=3.60 mhz=1040 libre=10931MB
+18:37:05 cpu=+52.9°C gpu=+52.0°C carga=3.58 mhz=1308 libre=10930MB
+18:37:15 cpu=+52.8°C gpu=+52.0°C carga=3.64 mhz=1051 libre=10930MB
+18:37:25 cpu=+52.4°C gpu=+52.0°C carga=3.48 mhz=1058 libre=10929MB
+18:37:35 cpu=+52.2°C gpu=+52.0°C carga=3.48 mhz=1240 libre=10933MB
+18:37:46 cpu=+52.2°C gpu=+51.0°C carga=3.32 mhz=1248 libre=10926MB
+18:37:56 cpu=+52.1°C gpu=+51.0°C carga=3.28 mhz=1058 libre=10924MB
+18:38:06 cpu=+51.9°C gpu=+51.0°C carga=3.00 mhz=1246 libre=10936MB
+18:38:16 cpu=+51.6°C gpu=+51.0°C carga=2.91 mhz=1183 libre=10931MB
+18:38:27 cpu=+51.8°C gpu=+51.0°C carga=2.86 mhz=1160 libre=10922MB
+18:38:37 cpu=+51.4°C gpu=+51.0°C carga=2.89 mhz=995 libre=10931MB
+18:38:47 cpu=+51.4°C gpu=+51.0°C carga=2.82 mhz=1183 libre=10930MB
+18:38:57 cpu=+51.4°C gpu=+50.0°C carga=2.76 mhz=1353 libre=10928MB
+18:39:08 cpu=+51.4°C gpu=+50.0°C carga=2.73 mhz=1304 libre=10926MB
+18:39:18 cpu=+51.4°C gpu=+50.0°C carga=2.70 mhz=1301 libre=10914MB
+18:39:28 cpu=+51.4°C gpu=+50.0°C carga=2.44 mhz=1061 libre=10925MB
+18:39:38 cpu=+51.2°C gpu=+50.0°C carga=2.22 mhz=995 libre=10931MB
+18:39:48 cpu=+51.0°C gpu=+50.0°C carga=2.03 mhz=1058 libre=10923MB
+18:39:59 cpu=+54.8°C gpu=+51.0°C carga=2.17 mhz=1154 libre=10921MB
+18:40:09 cpu=+50.8°C gpu=+49.0°C carga=1.91 mhz=906 libre=11468MB
+18:40:19 cpu=+50.0°C gpu=+50.0°C carga=1.62 mhz=967 libre=11471MB
+18:40:30 cpu=+49.9°C gpu=+49.0°C carga=1.41 mhz=879 libre=11477MB
+18:40:40 cpu=+50.8°C gpu=+50.0°C carga=1.49 mhz=844 libre=11446MB
+18:40:50 cpu=+51.5°C gpu=+51.0°C carga=1.26 mhz=906 libre=11475MB
+18:41:00 cpu=+51.0°C gpu=+50.0°C carga=1.07 mhz=1174 libre=11452MB
+18:41:10 cpu=+51.1°C gpu=+50.0°C carga=0.90 mhz=1587 libre=11453MB
+18:41:21 cpu=+52.0°C gpu=+51.0°C carga=1.06 mhz=1062 libre=11170MB
+18:41:31 cpu=+56.6°C gpu=+52.0°C carga=1.13 mhz=1450 libre=11133MB
+18:41:41 cpu=+56.2°C gpu=+52.0°C carga=1.11 mhz=1848 libre=11177MB
+18:41:51 cpu=+56.1°C gpu=+52.0°C carga=1.09 mhz=1413 libre=11174MB
+18:42:01 cpu=+59.2°C gpu=+55.0°C carga=1.40 mhz=1745 libre=10933MB
+18:42:11 cpu=+60.8°C gpu=+57.0°C carga=1.80 mhz=1930 libre=10957MB
+18:42:21 cpu=+60.8°C gpu=+57.0°C carga=2.14 mhz=1742 libre=10921MB
+18:42:31 cpu=+60.8°C gpu=+56.0°C carga=2.42 mhz=1960 libre=10961MB
+18:42:41 cpu=+61.4°C gpu=+57.0°C carga=2.91 mhz=1596 libre=10967MB
+18:42:51 cpu=+61.6°C gpu=+57.0°C carga=3.08 mhz=1607 libre=10910MB
+18:43:01 cpu=+61.8°C gpu=+57.0°C carga=3.22 mhz=1786 libre=10902MB
+18:43:11 cpu=+61.9°C gpu=+58.0°C carga=3.34 mhz=1905 libre=10900MB
+18:43:21 cpu=+62.1°C gpu=+58.0°C carga=3.59 mhz=1815 libre=10908MB
+18:43:32 cpu=+62.4°C gpu=+59.0°C carga=3.65 mhz=1625 libre=10914MB
+18:43:42 cpu=+62.2°C gpu=+58.0°C carga=3.79 mhz=1677 libre=10909MB
+18:43:52 cpu=+62.1°C gpu=+58.0°C carga=4.13 mhz=1697 libre=10916MB
+18:44:02 cpu=+62.1°C gpu=+58.0°C carga=4.11 mhz=1836 libre=10914MB
+18:44:12 cpu=+62.2°C gpu=+59.0°C carga=4.10 mhz=1886 libre=10908MB
+18:44:22 cpu=+63.0°C gpu=+59.0°C carga=4.08 mhz=2118 libre=10901MB
+18:44:32 cpu=+63.1°C gpu=+58.0°C carga=4.07 mhz=1685 libre=10917MB
+18:44:42 cpu=+63.1°C gpu=+59.0°C carga=4.06 mhz=1589 libre=10863MB
+18:44:52 cpu=+63.1°C gpu=+59.0°C carga=4.05 mhz=1758 libre=10857MB
+18:45:02 cpu=+63.6°C gpu=+59.0°C carga=4.04 mhz=1746 libre=10894MB
+18:45:12 cpu=+63.8°C gpu=+60.0°C carga=4.11 mhz=2169 libre=10901MB
+18:45:22 cpu=+64.2°C gpu=+59.0°C carga=4.09 mhz=1502 libre=10896MB
+18:45:32 cpu=+64.1°C gpu=+59.0°C carga=4.08 mhz=1719 libre=10913MB
+18:45:43 cpu=+64.2°C gpu=+59.0°C carga=4.06 mhz=1798 libre=10919MB
+18:45:53 cpu=+64.4°C gpu=+60.0°C carga=4.05 mhz=1914 libre=10911MB
+18:46:03 cpu=+64.5°C gpu=+60.0°C carga=4.04 mhz=1537 libre=10914MB
+18:46:13 cpu=+64.8°C gpu=+60.0°C carga=4.04 mhz=1611 libre=10917MB
+18:46:23 cpu=+64.8°C gpu=+60.0°C carga=4.03 mhz=1928 libre=10921MB
+18:46:34 cpu=+64.8°C gpu=+60.0°C carga=4.10 mhz=1760 libre=10919MB
+18:46:44 cpu=+65.2°C gpu=+60.0°C carga=4.08 mhz=1549 libre=10914MB
+18:46:54 cpu=+65.4°C gpu=+61.0°C carga=4.07 mhz=1607 libre=10920MB
+18:47:04 cpu=+64.6°C gpu=+59.0°C carga=4.06 mhz=1794 libre=10912MB
+18:47:15 cpu=+64.1°C gpu=+60.0°C carga=4.32 mhz=1733 libre=10919MB
+18:47:25 cpu=+62.6°C gpu=+58.0°C carga=4.03 mhz=1145 libre=10911MB
+18:47:35 cpu=+57.6°C gpu=+55.0°C carga=3.80 mhz=869 libre=11451MB
+18:47:45 cpu=+55.5°C gpu=+55.0°C carga=3.22 mhz=1173 libre=11447MB
+18:47:55 cpu=+55.1°C gpu=+54.0°C carga=2.72 mhz=1057 libre=11411MB
+18:48:05 cpu=+55.4°C gpu=+55.0°C carga=2.30 mhz=845 libre=11442MB
+18:48:16 cpu=+55.1°C gpu=+54.0°C carga=2.10 mhz=1071 libre=11387MB
+18:48:26 cpu=+54.4°C gpu=+54.0°C carga=1.85 mhz=1183 libre=11218MB
+18:48:36 cpu=+55.9°C gpu=+54.0°C carga=1.72 mhz=1022 libre=11143MB
+18:48:46 cpu=+58.4°C gpu=+54.0°C carga=1.61 mhz=1139 libre=11127MB
+18:48:56 cpu=+58.0°C gpu=+54.0°C carga=1.52 mhz=1095 libre=11137MB
+18:49:06 cpu=+57.6°C gpu=+53.0°C carga=1.44 mhz=1407 libre=11150MB
+18:49:17 cpu=+58.2°C gpu=+55.0°C carga=1.37 mhz=1225 libre=10944MB
+18:49:27 cpu=+54.1°C gpu=+53.0°C carga=1.39 mhz=1034 libre=11433MB
+18:49:37 cpu=+53.6°C gpu=+53.0°C carga=1.25 mhz=1188 libre=11426MB
+18:49:47 cpu=+53.0°C gpu=+52.0°C carga=1.13 mhz=1058 libre=11439MB
+18:49:57 cpu=+80.5°C gpu=+61.0°C carga=1.19 mhz=2545 libre=11109MB
+18:50:08 cpu=+82.0°C gpu=+63.0°C carga=1.16 mhz=1725 libre=11080MB
+18:50:18 cpu=+83.0°C gpu=+63.0°C carga=1.14 mhz=1856 libre=11069MB
+18:50:28 cpu=+83.6°C gpu=+63.0°C carga=1.12 mhz=1865 libre=11081MB
+18:50:38 cpu=+88.0°C gpu=+70.0°C carga=2.59 mhz=4182 libre=10496MB
+18:50:49 cpu=+92.1°C gpu=+73.0°C carga=4.14 mhz=4182 libre=10497MB
+18:50:59 cpu=+89.0°C gpu=+73.0°C carga=5.11 mhz=4042 libre=10504MB
+18:51:09 cpu=+89.8°C gpu=+75.0°C carga=5.86 mhz=4131 libre=10528MB
+18:51:19 cpu=+90.2°C gpu=+75.0°C carga=6.41 mhz=4109 libre=10495MB
+18:51:30 cpu=+92.8°C gpu=+75.0°C carga=7.15 mhz=3901 libre=10513MB
+18:51:40 cpu=+87.4°C gpu=+76.0°C carga=6.96 mhz=3892 libre=10519MB
+18:51:50 cpu=+88.6°C gpu=+76.0°C carga=7.43 mhz=3932 libre=10522MB
+18:52:00 cpu=+86.8°C gpu=+76.0°C carga=8.00 mhz=3582 libre=10516MB
+18:52:10 cpu=+81.9°C gpu=+73.0°C carga=8.47 mhz=3549 libre=10518MB
+18:52:20 cpu=+82.1°C gpu=+73.0°C carga=8.68 mhz=3541 libre=10536MB
+18:52:31 cpu=+80.0°C gpu=+72.0°C carga=8.80 mhz=3521 libre=10514MB
+18:52:41 cpu=+79.5°C gpu=+72.0°C carga=9.21 mhz=3526 libre=10518MB
+18:52:51 cpu=+78.8°C gpu=+71.0°C carga=9.59 mhz=3542 libre=10519MB
+18:53:01 cpu=+79.0°C gpu=+71.0°C carga=9.49 mhz=3551 libre=10515MB
+18:53:11 cpu=+79.5°C gpu=+71.0°C carga=9.56 mhz=3587 libre=10512MB
+18:53:21 cpu=+78.5°C gpu=+70.0°C carga=10.55 mhz=3439 libre=10516MB
+18:53:31 cpu=+78.6°C gpu=+71.0°C carga=10.63 mhz=3579 libre=10520MB
+18:53:41 cpu=+78.5°C gpu=+70.0°C carga=10.45 mhz=3599 libre=10510MB
+18:53:51 cpu=+78.4°C gpu=+71.0°C carga=10.78 mhz=3540 libre=10518MB
+18:54:01 cpu=+78.9°C gpu=+71.0°C carga=10.42 mhz=3553 libre=10518MB
+18:54:11 cpu=+79.4°C gpu=+70.0°C carga=10.25 mhz=3598 libre=10508MB
+18:54:21 cpu=+79.8°C gpu=+71.0°C carga=10.89 mhz=3578 libre=10492MB
+18:54:31 cpu=+78.8°C gpu=+71.0°C carga=11.13 mhz=3565 libre=10493MB
+18:54:41 cpu=+78.1°C gpu=+70.0°C carga=11.26 mhz=3526 libre=10513MB
+18:54:52 cpu=+78.9°C gpu=+71.0°C carga=11.46 mhz=3567 libre=10511MB
+18:55:02 cpu=+78.6°C gpu=+70.0°C carga=11.60 mhz=3581 libre=10493MB
+18:55:12 cpu=+78.6°C gpu=+70.0°C carga=11.58 mhz=3527 libre=10509MB
+18:55:22 cpu=+78.5°C gpu=+70.0°C carga=11.41 mhz=3527 libre=10499MB
+18:55:32 cpu=+78.0°C gpu=+70.0°C carga=11.35 mhz=3546 libre=10506MB
+18:55:42 cpu=+80.6°C gpu=+71.0°C carga=11.92 mhz=3558 libre=10516MB
+18:55:52 cpu=+78.5°C gpu=+70.0°C carga=12.14 mhz=3504 libre=10501MB
+18:56:02 cpu=+78.9°C gpu=+72.0°C carga=12.63 mhz=3563 libre=10501MB
+18:56:12 cpu=+80.8°C gpu=+72.0°C carga=12.84 mhz=3558 libre=10479MB
+18:56:22 cpu=+78.6°C gpu=+71.0°C carga=12.87 mhz=3562 libre=10486MB
+18:56:32 cpu=+79.6°C gpu=+70.0°C carga=12.89 mhz=3558 libre=10508MB
+18:56:43 cpu=+78.5°C gpu=+70.0°C carga=12.62 mhz=3527 libre=10495MB
+18:56:53 cpu=+78.2°C gpu=+70.0°C carga=12.37 mhz=3522 libre=10494MB
+18:57:03 cpu=+77.8°C gpu=+69.0°C carga=12.14 mhz=3659 libre=10505MB
+18:57:14 cpu=+78.4°C gpu=+70.0°C carga=11.89 mhz=3603 libre=10504MB
+18:57:24 cpu=+78.5°C gpu=+71.0°C carga=12.16 mhz=3544 libre=10452MB
+18:57:34 cpu=+79.0°C gpu=+71.0°C carga=11.92 mhz=3603 libre=10501MB
+18:57:44 cpu=+79.2°C gpu=+71.0°C carga=11.78 mhz=3447 libre=10508MB
+18:57:54 cpu=+84.0°C gpu=+71.0°C carga=11.56 mhz=2803 libre=10505MB
+=== nuevo arranque Sun Dec 20 19:42:19 CST 2026 ===
+19:42:19 cpu=+53.8°C gpu=+47.0°C carga=0.55 mhz=1004 libre=11462MB
+19:42:29 cpu=+47.5°C gpu=+47.0°C carga=0.62 mhz=1341 libre=11219MB
+19:42:39 cpu=+50.1°C gpu=+48.0°C carga=0.68 mhz=1272 libre=11101MB
+19:42:49 cpu=+53.1°C gpu=+50.0°C carga=0.73 mhz=2641 libre=10815MB
+19:42:59 cpu=+50.2°C gpu=+49.0°C carga=1.84 mhz=1609 libre=10773MB
+19:43:09 cpu=+51.0°C gpu=+50.0°C carga=2.79 mhz=1660 libre=10800MB
+19:43:19 cpu=+55.5°C gpu=+52.0°C carga=3.51 mhz=2855 libre=10803MB
+19:43:30 cpu=+57.8°C gpu=+54.0°C carga=3.82 mhz=2901 libre=10813MB
+19:43:40 cpu=+59.0°C gpu=+55.0°C carga=4.00 mhz=3080 libre=10784MB
+19:43:50 cpu=+56.9°C gpu=+54.0°C carga=4.39 mhz=1614 libre=10788MB
+19:44:00 cpu=+53.9°C gpu=+52.0°C carga=4.26 mhz=1668 libre=10804MB
+19:44:10 cpu=+53.6°C gpu=+52.0°C carga=3.91 mhz=1547 libre=10804MB
+19:44:20 cpu=+55.5°C gpu=+54.0°C carga=4.61 mhz=2006 libre=10793MB
+19:44:30 cpu=+54.9°C gpu=+53.0°C carga=5.13 mhz=2176 libre=10802MB
+19:44:40 cpu=+58.6°C gpu=+55.0°C carga=5.11 mhz=2659 libre=10812MB
+19:44:50 cpu=+59.4°C gpu=+55.0°C carga=5.40 mhz=2897 libre=10801MB
+19:45:00 cpu=+55.5°C gpu=+54.0°C carga=5.34 mhz=2151 libre=10791MB
+19:45:10 cpu=+54.4°C gpu=+53.0°C carga=5.37 mhz=1339 libre=10793MB
+19:45:20 cpu=+58.8°C gpu=+55.0°C carga=5.09 mhz=2727 libre=10799MB
+19:45:30 cpu=+59.8°C gpu=+55.0°C carga=5.47 mhz=3033 libre=10795MB
+19:45:41 cpu=+60.1°C gpu=+55.0°C carga=5.40 mhz=3082 libre=10783MB
+19:45:51 cpu=+57.0°C gpu=+54.0°C carga=5.41 mhz=1487 libre=10792MB
+19:46:01 cpu=+55.1°C gpu=+54.0°C carga=4.96 mhz=1900 libre=10796MB
+19:46:11 cpu=+59.6°C gpu=+56.0°C carga=5.13 mhz=2461 libre=10781MB
+19:46:21 cpu=+60.4°C gpu=+55.0°C carga=5.35 mhz=3080 libre=10797MB
+19:46:31 cpu=+60.9°C gpu=+56.0°C carga=5.37 mhz=2848 libre=10807MB
+19:46:41 cpu=+60.6°C gpu=+56.0°C carga=5.55 mhz=2558 libre=10799MB
+19:46:52 cpu=+61.1°C gpu=+57.0°C carga=5.63 mhz=3080 libre=10804MB
+19:47:02 cpu=+62.1°C gpu=+58.0°C carga=5.78 mhz=2725 libre=10790MB
+19:47:12 cpu=+62.6°C gpu=+57.0°C carga=5.88 mhz=2709 libre=10791MB
+19:47:23 cpu=+61.9°C gpu=+57.0°C carga=5.90 mhz=2436 libre=10794MB
+19:47:33 cpu=+61.9°C gpu=+57.0°C carga=5.76 mhz=2498 libre=10797MB
+19:47:43 cpu=+62.0°C gpu=+57.0°C carga=5.65 mhz=2888 libre=10787MB
+19:47:53 cpu=+62.9°C gpu=+57.0°C carga=5.86 mhz=3245 libre=10790MB
+19:48:03 cpu=+61.9°C gpu=+58.0°C carga=5.97 mhz=3192 libre=10790MB
+19:48:13 cpu=+62.6°C gpu=+58.0°C carga=6.28 mhz=2424 libre=10803MB
+19:48:24 cpu=+62.0°C gpu=+58.0°C carga=6.10 mhz=2759 libre=10807MB
+19:48:34 cpu=+63.6°C gpu=+58.0°C carga=6.09 mhz=2968 libre=10805MB
+19:48:44 cpu=+63.4°C gpu=+59.0°C carga=6.06 mhz=2599 libre=10835MB
+19:48:54 cpu=+63.2°C gpu=+59.0°C carga=5.44 mhz=2718 libre=10817MB
+19:49:04 cpu=+63.6°C gpu=+58.0°C carga=5.37 mhz=2421 libre=10837MB
+19:49:14 cpu=+63.9°C gpu=+59.0°C carga=5.23 mhz=2894 libre=10851MB
+19:49:25 cpu=+63.8°C gpu=+59.0°C carga=5.51 mhz=2717 libre=10837MB
+19:49:35 cpu=+63.1°C gpu=+59.0°C carga=5.89 mhz=2387 libre=10834MB
+19:49:45 cpu=+63.6°C gpu=+59.0°C carga=5.89 mhz=2483 libre=10832MB
+19:49:55 cpu=+64.0°C gpu=+59.0°C carga=6.14 mhz=2679 libre=10858MB
+19:50:05 cpu=+64.1°C gpu=+59.0°C carga=6.20 mhz=2129 libre=10830MB
+19:50:16 cpu=+62.6°C gpu=+59.0°C carga=5.56 mhz=2663 libre=10822MB
+19:50:26 cpu=+63.9°C gpu=+59.0°C carga=5.42 mhz=3115 libre=10840MB
+19:50:36 cpu=+63.6°C gpu=+59.0°C carga=5.35 mhz=2312 libre=10839MB
+19:50:46 cpu=+64.0°C gpu=+60.0°C carga=5.76 mhz=3072 libre=10841MB
+19:50:56 cpu=+64.0°C gpu=+59.0°C carga=5.78 mhz=2431 libre=10833MB
+19:51:07 cpu=+63.9°C gpu=+60.0°C carga=5.28 mhz=2719 libre=10828MB
+19:51:17 cpu=+64.2°C gpu=+59.0°C carga=5.23 mhz=2773 libre=10825MB
+19:51:27 cpu=+64.6°C gpu=+59.0°C carga=5.37 mhz=2716 libre=10814MB
+19:51:37 cpu=+64.4°C gpu=+60.0°C carga=5.54 mhz=2442 libre=10819MB
+19:51:48 cpu=+64.2°C gpu=+60.0°C carga=5.53 mhz=2714 libre=10819MB
+19:51:58 cpu=+64.5°C gpu=+60.0°C carga=5.60 mhz=2606 libre=10823MB
+19:52:08 cpu=+65.1°C gpu=+60.0°C carga=5.66 mhz=2895 libre=10834MB
+19:52:18 cpu=+64.8°C gpu=+60.0°C carga=5.49 mhz=2542 libre=10823MB
+19:52:28 cpu=+64.1°C gpu=+59.0°C carga=5.88 mhz=2698 libre=10814MB
+19:52:38 cpu=+63.6°C gpu=+59.0°C carga=5.66 mhz=3216 libre=10833MB
+19:52:49 cpu=+64.8°C gpu=+59.0°C carga=6.02 mhz=2299 libre=10835MB
+19:52:59 cpu=+64.5°C gpu=+60.0°C carga=6.03 mhz=2896 libre=10828MB
+19:53:09 cpu=+64.1°C gpu=+60.0°C carga=5.73 mhz=2542 libre=10834MB
+19:53:19 cpu=+65.1°C gpu=+59.0°C carga=5.70 mhz=2652 libre=10828MB
+19:53:29 cpu=+65.5°C gpu=+60.0°C carga=5.83 mhz=2883 libre=10843MB
+19:53:39 cpu=+64.8°C gpu=+60.0°C carga=5.92 mhz=2896 libre=10802MB
+19:53:49 cpu=+63.6°C gpu=+59.0°C carga=5.85 mhz=2983 libre=10821MB
+19:53:59 cpu=+63.5°C gpu=+59.0°C carga=5.57 mhz=3071 libre=10829MB
+19:54:09 cpu=+63.9°C gpu=+59.0°C carga=5.54 mhz=2893 libre=10828MB
+19:54:19 cpu=+64.0°C gpu=+60.0°C carga=5.68 mhz=3250 libre=10819MB
+19:54:29 cpu=+64.4°C gpu=+59.0°C carga=5.57 mhz=2651 libre=10828MB
+19:54:39 cpu=+64.6°C gpu=+59.0°C carga=5.56 mhz=2763 libre=10829MB
+19:54:49 cpu=+66.0°C gpu=+61.0°C carga=5.70 mhz=2995 libre=10805MB
+19:54:59 cpu=+66.2°C gpu=+62.0°C carga=5.90 mhz=3109 libre=10828MB
+19:55:10 cpu=+64.5°C gpu=+60.0°C carga=5.76 mhz=2790 libre=10820MB
+19:55:20 cpu=+63.6°C gpu=+59.0°C carga=5.26 mhz=3029 libre=10819MB
+19:55:30 cpu=+63.6°C gpu=+59.0°C carga=5.24 mhz=3070 libre=10833MB
+19:55:40 cpu=+64.4°C gpu=+59.0°C carga=5.29 mhz=2960 libre=10839MB
+19:55:50 cpu=+64.0°C gpu=+60.0°C carga=5.33 mhz=2417 libre=10832MB
+19:56:00 cpu=+64.5°C gpu=+60.0°C carga=4.97 mhz=2606 libre=10814MB
+19:56:10 cpu=+65.2°C gpu=+60.0°C carga=5.06 mhz=2278 libre=10823MB
+19:56:20 cpu=+65.2°C gpu=+60.0°C carga=5.07 mhz=2894 libre=10831MB
+19:56:30 cpu=+64.8°C gpu=+59.0°C carga=5.20 mhz=1778 libre=10832MB
+19:56:40 cpu=+63.0°C gpu=+58.0°C carga=5.33 mhz=2893 libre=10820MB
+19:56:50 cpu=+63.6°C gpu=+59.0°C carga=5.45 mhz=2630 libre=10824MB
+19:57:00 cpu=+64.2°C gpu=+59.0°C carga=5.47 mhz=3250 libre=10817MB
+19:57:10 cpu=+64.6°C gpu=+59.0°C carga=5.48 mhz=2651 libre=10831MB
+19:57:20 cpu=+65.0°C gpu=+60.0°C carga=5.63 mhz=2617 libre=10834MB
+19:57:31 cpu=+64.4°C gpu=+60.0°C carga=5.75 mhz=2298 libre=10822MB
+19:57:41 cpu=+64.4°C gpu=+60.0°C carga=5.77 mhz=2771 libre=10813MB
+19:57:51 cpu=+65.2°C gpu=+61.0°C carga=6.03 mhz=3251 libre=10819MB
+19:58:01 cpu=+65.8°C gpu=+61.0°C carga=5.87 mhz=2672 libre=10821MB
+19:58:11 cpu=+64.9°C gpu=+60.0°C carga=5.74 mhz=2718 libre=10819MB
+19:58:22 cpu=+64.4°C gpu=+60.0°C carga=5.77 mhz=2717 libre=10825MB
+19:58:32 cpu=+64.6°C gpu=+59.0°C carga=5.89 mhz=2542 libre=10825MB
+19:58:42 cpu=+64.2°C gpu=+60.0°C carga=5.93 mhz=2664 libre=10821MB
+19:58:53 cpu=+63.6°C gpu=+60.0°C carga=5.41 mhz=3001 libre=10822MB
+19:59:03 cpu=+64.1°C gpu=+60.0°C carga=5.88 mhz=2896 libre=10829MB
+19:59:13 cpu=+64.5°C gpu=+60.0°C carga=5.52 mhz=2543 libre=10814MB
+19:59:23 cpu=+65.1°C gpu=+61.0°C carga=5.59 mhz=2641 libre=10815MB
+19:59:34 cpu=+64.6°C gpu=+60.0°C carga=5.04 mhz=2616 libre=10830MB
+19:59:44 cpu=+64.5°C gpu=+60.0°C carga=5.12 mhz=2721 libre=10830MB
+19:59:54 cpu=+64.2°C gpu=+58.0°C carga=4.96 mhz=3249 libre=10825MB
+20:00:04 cpu=+64.4°C gpu=+59.0°C carga=5.28 mhz=2763 libre=10825MB
+20:00:14 cpu=+64.0°C gpu=+59.0°C carga=5.47 mhz=2845 libre=10821MB
+20:00:25 cpu=+64.0°C gpu=+60.0°C carga=5.79 mhz=2720 libre=10817MB
+20:00:35 cpu=+64.4°C gpu=+60.0°C carga=5.60 mhz=3249 libre=10813MB
+20:00:45 cpu=+64.5°C gpu=+60.0°C carga=5.59 mhz=2881 libre=10834MB
+20:00:55 cpu=+64.8°C gpu=+60.0°C carga=5.79 mhz=2611 libre=10821MB
+20:01:05 cpu=+64.8°C gpu=+60.0°C carga=5.67 mhz=2718 libre=10824MB
+20:01:15 cpu=+64.8°C gpu=+59.0°C carga=5.56 mhz=2788 libre=10828MB
+20:01:26 cpu=+64.4°C gpu=+60.0°C carga=5.86 mhz=2322 libre=10829MB
+20:01:36 cpu=+63.2°C gpu=+59.0°C carga=5.95 mhz=3075 libre=10816MB
+20:01:46 cpu=+63.1°C gpu=+59.0°C carga=5.56 mhz=2475 libre=10823MB
+20:01:56 cpu=+63.6°C gpu=+59.0°C carga=5.46 mhz=3067 libre=10824MB
+20:02:07 cpu=+64.5°C gpu=+59.0°C carga=5.39 mhz=2650 libre=10815MB
+20:02:17 cpu=+64.6°C gpu=+60.0°C carga=5.40 mhz=2542 libre=10821MB
+20:02:27 cpu=+64.2°C gpu=+60.0°C carga=5.41 mhz=2848 libre=10819MB
+20:02:37 cpu=+65.4°C gpu=+60.0°C carga=5.35 mhz=2718 libre=10810MB
+20:02:47 cpu=+65.4°C gpu=+61.0°C carga=5.50 mhz=2542 libre=10821MB
+20:02:57 cpu=+64.1°C gpu=+59.0°C carga=5.65 mhz=2160 libre=10822MB
+20:03:08 cpu=+62.6°C gpu=+59.0°C carga=5.39 mhz=3074 libre=10826MB
+20:03:18 cpu=+63.0°C gpu=+59.0°C carga=4.94 mhz=2430 libre=10824MB
+20:03:28 cpu=+63.9°C gpu=+59.0°C carga=5.11 mhz=2897 libre=10832MB
+20:03:38 cpu=+64.2°C gpu=+59.0°C carga=5.63 mhz=2187 libre=10812MB
+20:03:49 cpu=+64.9°C gpu=+60.0°C carga=5.63 mhz=2476 libre=10819MB
+20:03:59 cpu=+64.8°C gpu=+60.0°C carga=5.61 mhz=2456 libre=10814MB
+20:04:09 cpu=+64.6°C gpu=+60.0°C carga=5.62 mhz=2571 libre=10810MB
+20:04:19 cpu=+65.5°C gpu=+60.0°C carga=5.84 mhz=3169 libre=10823MB
+20:04:29 cpu=+65.1°C gpu=+60.0°C carga=5.86 mhz=2705 libre=10808MB
+20:04:39 cpu=+64.0°C gpu=+60.0°C carga=5.89 mhz=2715 libre=10817MB
+20:04:49 cpu=+64.0°C gpu=+59.0°C carga=5.75 mhz=2954 libre=10824MB
+20:04:59 cpu=+64.1°C gpu=+59.0°C carga=5.72 mhz=2604 libre=10817MB
+20:05:09 cpu=+63.6°C gpu=+59.0°C carga=5.61 mhz=2332 libre=10817MB
+20:05:19 cpu=+64.1°C gpu=+60.0°C carga=5.59 mhz=1924 libre=10828MB
+20:05:29 cpu=+64.8°C gpu=+60.0°C carga=5.50 mhz=2826 libre=10814MB
+20:05:39 cpu=+65.1°C gpu=+60.0°C carga=5.52 mhz=3074 libre=10819MB
+20:05:49 cpu=+65.1°C gpu=+61.0°C carga=5.44 mhz=2672 libre=10821MB
+20:06:00 cpu=+64.6°C gpu=+60.0°C carga=5.28 mhz=2585 libre=10818MB
+20:06:10 cpu=+64.0°C gpu=+59.0°C carga=5.09 mhz=2719 libre=10818MB
+20:06:20 cpu=+64.1°C gpu=+59.0°C carga=5.01 mhz=2824 libre=10826MB
+20:06:30 cpu=+64.5°C gpu=+60.0°C carga=5.47 mhz=3071 libre=10804MB
+20:06:40 cpu=+63.9°C gpu=+60.0°C carga=5.40 mhz=2717 libre=10825MB
+20:06:50 cpu=+64.0°C gpu=+59.0°C carga=5.34 mhz=2891 libre=10821MB
+20:07:00 cpu=+64.9°C gpu=+61.0°C carga=5.62 mhz=2894 libre=10823MB
+20:07:10 cpu=+67.1°C gpu=+61.0°C carga=5.37 mhz=3069 libre=10827MB
+20:07:20 cpu=+66.0°C gpu=+61.0°C carga=5.54 mhz=2374 libre=10820MB
+20:07:30 cpu=+65.2°C gpu=+60.0°C carga=5.23 mhz=2885 libre=10822MB
+20:07:40 cpu=+65.0°C gpu=+60.0°C carga=5.20 mhz=2542 libre=10825MB
+20:07:51 cpu=+65.1°C gpu=+60.0°C carga=5.17 mhz=2079 libre=10823MB
+20:08:01 cpu=+64.6°C gpu=+60.0°C carga=5.45 mhz=2914 libre=10818MB
+20:08:11 cpu=+63.9°C gpu=+60.0°C carga=5.30 mhz=2715 libre=10823MB
+20:08:21 cpu=+64.2°C gpu=+60.0°C carga=4.79 mhz=2830 libre=10815MB
+20:08:32 cpu=+64.5°C gpu=+59.0°C carga=4.80 mhz=2539 libre=10825MB
+20:08:42 cpu=+65.5°C gpu=+61.0°C carga=5.08 mhz=2541 libre=10818MB
+20:08:52 cpu=+64.4°C gpu=+60.0°C carga=5.21 mhz=2722 libre=10817MB
+20:09:02 cpu=+64.6°C gpu=+59.0°C carga=5.46 mhz=3070 libre=10817MB
+20:09:13 cpu=+64.5°C gpu=+59.0°C carga=5.32 mhz=2608 libre=10812MB
+20:09:23 cpu=+64.2°C gpu=+60.0°C carga=5.59 mhz=3248 libre=10817MB
+20:09:33 cpu=+62.1°C gpu=+59.0°C carga=5.34 mhz=2365 libre=10817MB
+20:09:43 cpu=+63.1°C gpu=+59.0°C carga=5.06 mhz=3075 libre=10832MB
+20:09:53 cpu=+64.0°C gpu=+59.0°C carga=5.11 mhz=2296 libre=10831MB
+20:10:03 cpu=+64.4°C gpu=+60.0°C carga=5.09 mhz=2490 libre=10828MB
+20:10:14 cpu=+65.4°C gpu=+60.0°C carga=5.24 mhz=2758 libre=10825MB
+20:10:24 cpu=+64.6°C gpu=+60.0°C carga=5.21 mhz=2893 libre=10822MB
+20:10:34 cpu=+64.2°C gpu=+60.0°C carga=5.27 mhz=2707 libre=10825MB
+20:10:45 cpu=+64.2°C gpu=+59.0°C carga=5.16 mhz=2542 libre=10821MB
+20:10:55 cpu=+64.4°C gpu=+59.0°C carga=5.21 mhz=2544 libre=10819MB
+20:11:05 cpu=+63.9°C gpu=+59.0°C carga=5.18 mhz=2719 libre=10818MB
+20:11:15 cpu=+64.2°C gpu=+59.0°C carga=5.25 mhz=2890 libre=10824MB
+20:11:26 cpu=+65.0°C gpu=+60.0°C carga=5.44 mhz=2812 libre=10821MB
+20:11:36 cpu=+65.2°C gpu=+60.0°C carga=5.53 mhz=2716 libre=10825MB
+20:11:46 cpu=+64.2°C gpu=+59.0°C carga=5.61 mhz=2761 libre=10818MB
+20:11:57 cpu=+65.2°C gpu=+61.0°C carga=5.76 mhz=2826 libre=10819MB
+20:12:07 cpu=+65.9°C gpu=+61.0°C carga=5.57 mhz=2937 libre=10815MB
+20:12:17 cpu=+65.5°C gpu=+60.0°C carga=5.48 mhz=2607 libre=10831MB
+20:12:27 cpu=+64.5°C gpu=+60.0°C carga=5.61 mhz=2591 libre=10802MB
+20:12:37 cpu=+64.8°C gpu=+59.0°C carga=5.28 mhz=2364 libre=10819MB
+20:12:48 cpu=+64.9°C gpu=+60.0°C carga=5.47 mhz=2720 libre=10818MB
+20:12:58 cpu=+64.6°C gpu=+60.0°C carga=5.40 mhz=3248 libre=10817MB
+20:13:08 cpu=+64.6°C gpu=+59.0°C carga=5.57 mhz=2206 libre=10813MB
+20:13:19 cpu=+64.8°C gpu=+61.0°C carga=5.48 mhz=2957 libre=10818MB
+20:13:29 cpu=+64.9°C gpu=+60.0°C carga=5.42 mhz=2595 libre=10811MB
+20:13:39 cpu=+65.1°C gpu=+60.0°C carga=5.44 mhz=2759 libre=10808MB
+20:13:49 cpu=+64.5°C gpu=+60.0°C carga=5.37 mhz=2539 libre=10814MB
+20:13:59 cpu=+64.2°C gpu=+59.0°C carga=5.31 mhz=2473 libre=10808MB
+20:14:09 cpu=+64.4°C gpu=+60.0°C carga=5.29 mhz=3071 libre=10824MB
+20:14:19 cpu=+64.5°C gpu=+60.0°C carga=5.48 mhz=2850 libre=10829MB
+20:14:29 cpu=+64.5°C gpu=+60.0°C carga=5.41 mhz=2824 libre=10825MB
+20:14:39 cpu=+64.0°C gpu=+60.0°C carga=5.50 mhz=2832 libre=10823MB
+20:14:49 cpu=+64.9°C gpu=+60.0°C carga=5.56 mhz=3068 libre=10822MB
+20:14:59 cpu=+65.1°C gpu=+60.0°C carga=5.55 mhz=3070 libre=10821MB
+20:15:09 cpu=+64.9°C gpu=+61.0°C carga=5.54 mhz=2893 libre=10815MB
+20:15:19 cpu=+64.4°C gpu=+60.0°C carga=5.68 mhz=2147 libre=10803MB
+20:15:29 cpu=+64.5°C gpu=+59.0°C carga=6.05 mhz=2951 libre=10813MB
+20:15:40 cpu=+64.2°C gpu=+59.0°C carga=5.82 mhz=3073 libre=10803MB
+20:15:50 cpu=+63.9°C gpu=+59.0°C carga=5.93 mhz=2813 libre=10807MB
+20:16:00 cpu=+62.1°C gpu=+59.0°C carga=5.64 mhz=2481 libre=10816MB
+20:16:10 cpu=+63.1°C gpu=+59.0°C carga=5.38 mhz=2476 libre=10821MB
+20:16:20 cpu=+63.9°C gpu=+59.0°C carga=5.34 mhz=2428 libre=10824MB
+20:16:30 cpu=+64.4°C gpu=+60.0°C carga=5.53 mhz=2373 libre=10816MB
+20:16:40 cpu=+64.8°C gpu=+60.0°C carga=5.59 mhz=3069 libre=10821MB
+20:16:50 cpu=+64.4°C gpu=+60.0°C carga=5.48 mhz=2720 libre=10814MB
+20:17:00 cpu=+65.0°C gpu=+60.0°C carga=5.17 mhz=2878 libre=10814MB
+20:17:10 cpu=+64.4°C gpu=+59.0°C carga=5.28 mhz=2818 libre=10810MB
+20:17:20 cpu=+64.2°C gpu=+60.0°C carga=5.70 mhz=2254 libre=10812MB
+20:17:30 cpu=+64.0°C gpu=+59.0°C carga=5.61 mhz=2541 libre=10823MB
+20:17:40 cpu=+64.4°C gpu=+59.0°C carga=5.74 mhz=3071 libre=10819MB
+20:17:51 cpu=+64.8°C gpu=+60.0°C carga=5.78 mhz=2718 libre=10823MB
+20:18:01 cpu=+66.5°C gpu=+62.0°C carga=5.74 mhz=2899 libre=10807MB
+20:18:11 cpu=+65.9°C gpu=+61.0°C carga=5.38 mhz=2896 libre=10815MB
+20:18:21 cpu=+65.1°C gpu=+60.0°C carga=4.86 mhz=2691 libre=10797MB
+20:18:31 cpu=+64.2°C gpu=+60.0°C carga=5.11 mhz=2750 libre=10814MB
+20:18:41 cpu=+65.0°C gpu=+60.0°C carga=5.17 mhz=2904 libre=10650MB
+20:18:52 cpu=+64.8°C gpu=+60.0°C carga=5.52 mhz=2647 libre=10812MB
+20:19:02 cpu=+64.5°C gpu=+60.0°C carga=5.52 mhz=2647 libre=10807MB
+20:19:12 cpu=+64.5°C gpu=+60.0°C carga=5.82 mhz=3119 libre=10809MB
+20:19:22 cpu=+65.4°C gpu=+60.0°C carga=6.17 mhz=2719 libre=10799MB
+20:19:33 cpu=+65.8°C gpu=+61.0°C carga=6.06 mhz=2252 libre=10798MB
+20:19:43 cpu=+65.6°C gpu=+61.0°C carga=6.12 mhz=2718 libre=10816MB
+20:19:53 cpu=+65.2°C gpu=+60.0°C carga=5.97 mhz=2658 libre=10810MB
+20:20:03 cpu=+64.9°C gpu=+60.0°C carga=6.29 mhz=3243 libre=10816MB
+20:20:13 cpu=+64.8°C gpu=+59.0°C carga=6.24 mhz=2896 libre=10816MB
+20:20:23 cpu=+64.2°C gpu=+59.0°C carga=6.13 mhz=2672 libre=10812MB
+20:20:34 cpu=+64.8°C gpu=+60.0°C carga=6.03 mhz=2677 libre=10810MB
+20:20:44 cpu=+65.1°C gpu=+60.0°C carga=6.11 mhz=2784 libre=10815MB
+20:20:54 cpu=+64.5°C gpu=+60.0°C carga=6.22 mhz=2895 libre=10805MB
+20:21:04 cpu=+64.0°C gpu=+60.0°C carga=6.49 mhz=2421 libre=10812MB
+20:21:14 cpu=+64.9°C gpu=+60.0°C carga=6.25 mhz=2690 libre=10820MB
+20:21:25 cpu=+64.9°C gpu=+60.0°C carga=6.52 mhz=2807 libre=10817MB
+20:21:35 cpu=+65.4°C gpu=+60.0°C carga=6.90 mhz=2718 libre=10817MB
+20:21:45 cpu=+64.6°C gpu=+60.0°C carga=6.36 mhz=2658 libre=10812MB
+20:21:55 cpu=+64.4°C gpu=+60.0°C carga=5.69 mhz=2671 libre=10807MB
+20:22:06 cpu=+64.4°C gpu=+59.0°C carga=5.66 mhz=2894 libre=10809MB
+20:22:16 cpu=+64.5°C gpu=+60.0°C carga=5.78 mhz=3067 libre=10818MB
+20:22:26 cpu=+61.9°C gpu=+58.0°C carga=5.44 mhz=2646 libre=10804MB
+20:22:36 cpu=+62.8°C gpu=+59.0°C carga=5.13 mhz=2897 libre=10816MB
+20:22:46 cpu=+64.0°C gpu=+60.0°C carga=5.11 mhz=2894 libre=10823MB
+20:22:56 cpu=+64.4°C gpu=+60.0°C carga=5.33 mhz=2891 libre=10827MB
+20:23:07 cpu=+64.9°C gpu=+60.0°C carga=5.82 mhz=2369 libre=10812MB
+20:23:17 cpu=+64.9°C gpu=+60.0°C carga=5.46 mhz=2721 libre=10819MB
+20:23:27 cpu=+64.9°C gpu=+60.0°C carga=5.08 mhz=3076 libre=10818MB
+20:23:37 cpu=+65.0°C gpu=+60.0°C carga=5.20 mhz=2606 libre=10816MB
+20:23:48 cpu=+64.5°C gpu=+60.0°C carga=5.47 mhz=2892 libre=10815MB
+20:23:58 cpu=+63.9°C gpu=+59.0°C carga=5.47 mhz=2893 libre=10806MB
+20:24:08 cpu=+64.2°C gpu=+60.0°C carga=5.25 mhz=2676 libre=10815MB
+20:24:18 cpu=+65.5°C gpu=+60.0°C carga=5.44 mhz=2654 libre=10809MB
+20:24:29 cpu=+66.4°C gpu=+61.0°C carga=5.45 mhz=2128 libre=10806MB
+20:24:39 cpu=+65.0°C gpu=+60.0°C carga=5.38 mhz=2888 libre=10801MB
+20:24:49 cpu=+64.9°C gpu=+60.0°C carga=5.72 mhz=2571 libre=10818MB
+20:24:59 cpu=+64.8°C gpu=+59.0°C carga=5.60 mhz=3248 libre=10808MB
+20:25:09 cpu=+64.4°C gpu=+60.0°C carga=5.75 mhz=2718 libre=10797MB
+20:25:19 cpu=+63.8°C gpu=+60.0°C carga=5.72 mhz=2864 libre=10808MB
+20:25:29 cpu=+64.2°C gpu=+60.0°C carga=5.99 mhz=2984 libre=10803MB
+20:25:39 cpu=+63.9°C gpu=+59.0°C carga=5.62 mhz=2890 libre=10809MB
+20:25:49 cpu=+64.9°C gpu=+60.0°C carga=5.52 mhz=2894 libre=10817MB
+20:25:59 cpu=+65.1°C gpu=+60.0°C carga=5.50 mhz=2985 libre=10816MB
+20:26:09 cpu=+64.5°C gpu=+59.0°C carga=4.97 mhz=2540 libre=10809MB
+20:26:19 cpu=+64.2°C gpu=+59.0°C carga=5.28 mhz=2717 libre=10814MB
+20:26:29 cpu=+64.4°C gpu=+59.0°C carga=5.24 mhz=3071 libre=10809MB
+20:26:40 cpu=+63.8°C gpu=+59.0°C carga=5.20 mhz=2719 libre=10813MB
+20:26:50 cpu=+63.2°C gpu=+59.0°C carga=5.71 mhz=2412 libre=10816MB
+20:27:00 cpu=+64.1°C gpu=+60.0°C carga=5.58 mhz=3070 libre=10826MB
+20:27:10 cpu=+65.1°C gpu=+60.0°C carga=5.79 mhz=3070 libre=10824MB
+20:27:20 cpu=+65.1°C gpu=+60.0°C carga=5.91 mhz=2901 libre=10818MB
+20:27:30 cpu=+64.5°C gpu=+60.0°C carga=5.77 mhz=2718 libre=10821MB
+20:27:40 cpu=+64.2°C gpu=+59.0°C carga=5.89 mhz=2892 libre=10806MB
+20:27:50 cpu=+64.4°C gpu=+59.0°C carga=5.90 mhz=2848 libre=10811MB
+20:28:01 cpu=+64.0°C gpu=+59.0°C carga=6.01 mhz=2719 libre=10808MB
+20:28:11 cpu=+63.2°C gpu=+58.0°C carga=5.39 mhz=2971 libre=10812MB
+20:28:21 cpu=+64.2°C gpu=+59.0°C carga=5.58 mhz=2892 libre=10814MB
+20:28:31 cpu=+64.6°C gpu=+60.0°C carga=5.32 mhz=2719 libre=10816MB
+20:28:42 cpu=+64.6°C gpu=+60.0°C carga=5.27 mhz=2894 libre=10820MB
+20:28:52 cpu=+63.6°C gpu=+59.0°C carga=5.15 mhz=3245 libre=10816MB
+20:29:02 cpu=+64.2°C gpu=+60.0°C carga=5.04 mhz=3246 libre=10816MB
+20:29:12 cpu=+65.5°C gpu=+60.0°C carga=5.34 mhz=2641 libre=10816MB
+20:29:22 cpu=+65.6°C gpu=+60.0°C carga=5.31 mhz=2892 libre=10816MB
+20:29:32 cpu=+65.0°C gpu=+60.0°C carga=5.72 mhz=2939 libre=10804MB
+20:29:42 cpu=+64.2°C gpu=+59.0°C carga=5.45 mhz=2544 libre=10811MB
+20:29:53 cpu=+63.9°C gpu=+59.0°C carga=5.52 mhz=2898 libre=10819MB
+20:30:03 cpu=+64.2°C gpu=+59.0°C carga=5.45 mhz=2542 libre=10822MB
+20:30:13 cpu=+65.1°C gpu=+60.0°C carga=5.60 mhz=2834 libre=10809MB
+20:30:24 cpu=+64.5°C gpu=+60.0°C carga=5.58 mhz=2719 libre=10796MB
+20:30:34 cpu=+65.2°C gpu=+60.0°C carga=5.73 mhz=2366 libre=10804MB
+20:30:44 cpu=+65.2°C gpu=+61.0°C carga=5.69 mhz=2718 libre=10820MB
+20:30:54 cpu=+65.1°C gpu=+60.0°C carga=5.59 mhz=2900 libre=10778MB
+20:31:04 cpu=+64.5°C gpu=+59.0°C carga=5.58 mhz=2916 libre=10781MB
+20:31:14 cpu=+64.5°C gpu=+59.0°C carga=5.33 mhz=2882 libre=10777MB
+20:31:24 cpu=+64.2°C gpu=+60.0°C carga=5.50 mhz=2804 libre=10796MB
+20:31:34 cpu=+64.6°C gpu=+60.0°C carga=5.64 mhz=2843 libre=10802MB
+20:31:44 cpu=+64.2°C gpu=+60.0°C carga=5.32 mhz=2725 libre=10791MB
+20:31:55 cpu=+64.8°C gpu=+60.0°C carga=5.27 mhz=2710 libre=10812MB
+20:32:05 cpu=+64.8°C gpu=+60.0°C carga=5.23 mhz=2541 libre=10812MB
+20:32:15 cpu=+65.4°C gpu=+60.0°C carga=5.58 mhz=2632 libre=10830MB
+20:32:25 cpu=+64.4°C gpu=+60.0°C carga=5.72 mhz=2542 libre=10807MB
+20:32:36 cpu=+63.8°C gpu=+59.0°C carga=5.45 mhz=2541 libre=10808MB
+20:32:46 cpu=+63.9°C gpu=+60.0°C carga=5.62 mhz=2893 libre=10812MB
+20:32:56 cpu=+64.9°C gpu=+60.0°C carga=5.60 mhz=2896 libre=10813MB

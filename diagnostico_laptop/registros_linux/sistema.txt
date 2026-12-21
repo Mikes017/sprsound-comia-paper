@@ -1,0 +1,9 @@
+Linux mike-ROG-Flow-X13-GV301RE-GV301RE 6.17.0-41-generic #41-Ubuntu SMP PREEMPT_DYNAMIC Sat Jun 20 18:01:40 UTC 2026 x86_64 GNU/Linux
+
+amd-pstate-epp
+Model name:                              AMD Ryzen 9 6900HS with Radeon Graphics
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+CPU(s) scaling MHz:                      41%
+CPU max MHz:                             3301.0000
+CPU min MHz:                             416.3430
