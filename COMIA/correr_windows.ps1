@@ -28,3 +28,4 @@ $codigo = $LASTEXITCODE
 [Win32.Energia]::SetThreadExecutionState([uint32]2147483648) | Out-Null    # vuelve al comportamiento normal
 Write-Host "Fin: $(Get-Date)  ->  codigo $codigo"
 if ($codigo -ne 0) { Get-Content $log -Tail 30 }
+exit $codigo

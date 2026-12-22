@@ -1,0 +1,5 @@
+comparación,métrica,diferencia,IC 95 %,p (permutación),"p (Holm, 2 comparaciones)"
+base robusta − base62,F1 Discontinuo,-6.136408051592731,-10.3 a -0.9,0.08029197080291971,0.16058394160583941
+base robusta − base62,F1 macro,-5.097489984923371,-7.4 a -2.4,0.0004999500049995,0.000999900009999
+multiescala robusta − multiescala,F1 Discontinuo,-4.386580390322493,-10.3 a 1.2,0.2542745725427457,0.2542745725427457
+multiescala robusta − multiescala,F1 macro,-1.471150851177832,-4.8 a 1.3,0.4253574642535746,0.4253574642535746

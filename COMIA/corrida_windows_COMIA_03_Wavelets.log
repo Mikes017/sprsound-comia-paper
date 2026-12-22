@@ -1,0 +1,145 @@
+[NbConvertApp] Converting notebook COMIA_03_Wavelets.ipynb to notebook
+0.01s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.01s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_a7ea44dc511a4225929e0e84e8d09d79_e073a38cc78643f28af5a4ab5c0dab97'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_e82f0be1d64c4341a70d29cc245c9642_8b4c3a3108e9441bba7c405e73e925f7'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_4c8a5256e0ff42e8ba95102b0d05152b_2da66482a31d47eb8a66713398318985'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_dd75c368858f48ddb40719671bbe4bca_d56c13b5006f47beaa5bcd104c3af634'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_1ef3b6991bdb45b2a6175996b2afe572_29dfe55f53e34972a982e393472f6a41'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_147c578720e048b484fa90bd5cec50a7_e6062b9f70f749d398970dd199819310'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_b61b4357a0c34d54a6e77d12901d69d7_402be35840004854a16ef55449e1df54'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_735cd4ec38c545b5b3dc776a5a95b2af_283eedcbd4904cdda8afba57aa378e78'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_515e5bdda49247a8aecb84aeda2737cb_3d3452a865be43139027256558190572'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_d7ba1d04d1d749959128e0392ae9aace_3ca52497b5b849a49eca9b759ef77e0d'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_24ba2a492f174d738a74dfb216282dc1_aa4acc3f73454e439f9cf3dd65a8d834'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_ee86db3cf0ad4d239b247d5876c232f9_e30534b30be14500add213a1ce680452'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_db3a38abffe24d8789fceef703596c86_d6846f505ca549beb468a17c10ef3384'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_e6f98cf6db78452cbc45a9b1f2e90814_7ba5eda98ce44ba49cec175c31719cfc'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_a7fb7e7d9a224ee79f8d397c65ceb64c_4e4501c1af03408dafd97245e26ecb47'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_e6abb673222a4d6dabf2282481150f41_8904b1f59d05466d8bac4190e9e9c5a7'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_0f78a686ad53455c9847f1fe6665861e_4963b7b879584d9599582bf99b9acffd'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_0e65322a45fc4a1287809ec586227185_0b3c825d0dfa412fa81eb8080f6fb4e8'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_38f6c12c7dff4856a1b3e53bfb944fc0_97726fd2c65545d3b3ca340e595bfbe8'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_448579b535df4dc5b0b1aa6444d434b2_703d21ad6511460ba438aee6ffc9a1d7'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_2ddaf9e74b074176aadb88e99a57dc41_b9b992c0b3db4ebc9b467bc738c3cbba'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_fecf9e9117f54ce0a89de9f659402b76_bd5ad7e521124db8a5b0809b84555a0b'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_58be84a237794beaa2b12bd42654641c_21efb1b1fe3e4bc58a51f54de9df22b9'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_475ea4e082c14ae59de4c56c9b4d73cb_832ae56ada9b42079b253326a21130f3'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_3601a433f9ca42a4afa18cd8a29f684a_912e18447e784bf093ba2b825aa9e821'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_fb1366d101b642c78373cb04f22626d9_4e200f3e77224da99fa72a102f77a8a7'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_5360_cd8f704d3df144439fb3cd6c2059dac3_e38dd28baf984c0e80c8d9d595cd54ca'
+[NbConvertApp] Writing 212369 bytes to COMIA_03_Wavelets.ipynb

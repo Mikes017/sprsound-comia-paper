@@ -6,6 +6,7 @@ scipy==1.17.1
 scikit-learn==1.9.1
 xgboost==3.2.0
 matplotlib==3.11.2
+PyWavelets==1.9.0      # solo el Experimento 3 (wavelets)
 nbformat==5.9.2
 nbconvert==7.10.0
 ipykernel==6.28.0

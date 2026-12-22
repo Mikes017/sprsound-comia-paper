@@ -7,7 +7,11 @@ Experimentos del artículo, según las instrucciones de la doctora (`../Physics-
 | `comia.py` | Todo el procedimiento compartido: lectura, exclusiones, cuadros, variables, particiones, modelos, rejillas y métricas. Lo que cambia respecto al notebook original está marcado con `CORRECCIÓN` |
 | `COMIA_01_Baseline.ipynb` | Experimento 1: reproducción exacta de los resultados anteriores y línea base corregida (escalera de pasos A → D) |
 | `COMIA_02_Multiscale.ipynb` | Experimento 2: variables temporales en cuadros de 4, 8, 16 y 32 ms contra las 62 variables |
-| `generar_01_baseline.py`, `generar_02_multiscale.py` | Generan los notebooks (el texto y el código viven aquí) |
+| `COMIA_03_Wavelets.ipynb` | Experimento 3: variables de la DWT con 5 wavelets candidatas (elegida en la CV) y fusión con las 62 variables |
+| `COMIA_04_Agregacion.ipynb` | Experimento 4: resumen robusto (mediana, IQR, p90) contra el clásico en las ramas 1 y 2 |
+| `COMIA_05_Tres_ramas.ipynb` | Experimento 5: método propuesto (tres ramas fusionadas) contra la línea base; comparación principal del artículo y figura principal |
+| `generar_0N_*.py` | Generan los notebooks (el texto y el código viven aquí) |
+| `cola_windows.ps1` | Encola los Experimentos 4 y 5 detrás del 2 y el 3, esperando a que terminen y comprobando sus resultados |
 | `verificar_entorno.py` | Comprueba en otra computadora que el entorno da los mismos números que la caché (correrlo antes de continuar) |
 | `correr_windows.ps1` | Ejecuta un notebook en Windows sin que el equipo se suspenda |
 | `resultados/particiones_entrenamiento.csv` | Particiones por paciente (externas, internas, finales y de la regla), una fila por evento. Todos los experimentos las leen de aquí |

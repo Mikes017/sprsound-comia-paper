@@ -1,4 +1,4 @@
-"""Código compartido por los notebooks COMIA_01_Baseline y COMIA_02_Multiscale.
+"""Código compartido por los notebooks COMIA_01 a COMIA_05 (línea base, multiescala, wavelets, agregación y tres ramas).
 
 Todo lo que define las condiciones de evaluación vive aquí: lectura, exclusiones, cuadros, características, particiones,
 modelos y métricas. Así los dos experimentos usan exactamente el mismo procedimiento, y una corrección se aplica en un solo
@@ -73,6 +73,15 @@ def guardado(nombre, fn):
         os.fsync(f.fileno())
     os.replace(tmp, ruta)
     return r
+
+
+def leer_guardado(nombre):
+    """Lee un resultado de _cache/ sin calcularlo; None si todavía no existe."""
+    ruta = CACHE / f"{nombre}.pkl"
+    if not ruta.exists():
+        return None
+    with open(ruta, "rb") as f:
+        return pickle.load(f)
 
 
 # ---------------------------------------------------------------------------------------------------------------------
@@ -303,6 +312,152 @@ def describir_escala(seg, ventana_ms):
 
 def nombres_escala(ms):
     return [f"t{ms}_{v}_{r}" for r in RESUMENES for v in NOMBRES_TEMPORALES]
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Agregación robusta (Experimento 4): otra forma de resumir los cuadros de un evento
+# ---------------------------------------------------------------------------------------------------------------------
+# Resumen clásico: media y desviación (+ máximo en la rama 2). Resumen robusto: mediana, rango intercuartil (p75 - p25)
+# y percentil 90, uno por uno análogos de media, desviación y máximo. El p90 ignora un pico aislado (un golpe del
+# estetoscopio en un solo cuadro) pero conserva una cola alta que ocupa al menos ~10 % de los cuadros (crepitantes
+# repetidos a lo largo del evento). Percentiles con la interpolación lineal de numpy (la de omisión).
+RESUMENES_ROBUSTOS = ("mediana", "iqr", "p90")
+
+
+def resumen_robusto(F):
+    """F: (cuadros, variables) -> mediana, IQR y p90 de cada variable, concatenados en ese orden."""
+    q25, q50, q75, q90 = np.percentile(np.asarray(F, dtype=np.float64), [25, 50, 75, 90], axis=0)
+    return np.r_[q50, q75 - q25, q90]
+
+
+def describir_evento_robusto(seg):
+    """91 variables: las 30 variables por cuadro de la rama 1 (mismos cuadros corregidos de 512 muestras) resumidas
+    con mediana, IQR y p90, más la duración real. No lleva `curtosis_max`: su análogo robusto es `curtosis_p90`."""
+    seg = np.asarray(seg)
+    if len(seg) == 0:
+        raise ValueError("Evento respiratorio vacío")
+    duracion_real = len(seg) / FS
+    F = variables_espectrales(obtener_cuadros(seg, N_CUADRO, PASO), HANN, FREQS, MEL)
+    v = np.r_[resumen_robusto(F), duracion_real]
+    if not np.isfinite(v).all():
+        raise ValueError("variables no finitas")
+    return v
+
+
+NOMBRES_ROBUSTOS = [f"{n}_{r}" for r in RESUMENES_ROBUSTOS for n in NOMBRES_CUADRO] + ["duracion_s"]
+
+
+def multiescala_robusta(seg):
+    """84 variables: las 7 variables temporales por cuadro de cada escala corta, resumidas con mediana, IQR y p90
+    (21 por escala, en el orden de ESCALAS_CORTAS_MS). Sin duración: cada variante la agrega una vez."""
+    return np.concatenate([resumen_robusto(variables_temporales(obtener_cuadros_ms(seg, ms))) for ms in ESCALAS_CORTAS_MS])
+
+
+def nombres_multiescala_robusta():
+    return [f"t{ms}_{v}_{r}" for ms in ESCALAS_CORTAS_MS for r in RESUMENES_ROBUSTOS for v in NOMBRES_TEMPORALES]
+
+
+def holm(p):
+    """Valores p ajustados por Holm-Bonferroni (para las comparaciones exploratorias)."""
+    p = np.asarray(p, dtype=float)
+    orden = np.argsort(p)
+    ajust = np.empty_like(p)
+    acumulado = 0.0
+    for i, j in enumerate(orden):
+        acumulado = max(acumulado, min(1.0, (len(p) - i) * p[j]))
+        ajust[j] = acumulado
+    return ajust
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Variables wavelet (rama 3, Experimento 3)
+# ---------------------------------------------------------------------------------------------------------------------
+# Candidatas ordenadas de la más simple a la más compleja (largo del filtro: 2, 8, 14, 14, 16). Si dos empatan según la
+# regla de 1 EE, gana la que aparece primero. db7 y sym7 tienen el mismo largo; db7 va antes porque sym7 es su
+# variante casi simétrica (un cambio más respecto a la familia Daubechies).
+WAVELETS = ("haar", "db4", "db7", "sym7", "db8")
+NIVELES_DWT = 5                 # a 8 kHz deja la banda más baja (A5) en 0-125 Hz
+MODO_DWT = "symmetric"          # extensión en los bordes (la de PyWavelets por omisión)
+BANDAS_DWT = ["A5", "D5", "D4", "D3", "D2", "D1"]   # orden en que pywt.wavedec devuelve los coeficientes
+NOMBRES_WAVELET = ["energia_rel", "entropia", "desv", "curtosis", "pico"]
+TOL_DWT = 1e-9                  # tolerancia relativa a la amplitud del evento para considerar una sub-banda vacía
+
+
+def rango_bandas_dwt(fs=FS, niveles=NIVELES_DWT):
+    """Banda nominal de frecuencias (Hz) de cada sub-banda: D_j cubre fs/2^(j+1) a fs/2^j; A_J cubre 0 a fs/2^(J+1).
+    Es nominal: los filtros reales no cortan en seco (Haar es el que más se derrama a las bandas vecinas)."""
+    r = {f"D{j}": (fs / 2 ** (j + 1), fs / 2 ** j) for j in range(1, niveles + 1)}
+    r[f"A{niveles}"] = (0.0, fs / 2 ** (niveles + 1))
+    return {b: r[b] for b in BANDAS_DWT}
+
+
+def variables_wavelet(seg, wavelet, niveles=NIVELES_DWT, modo=MODO_DWT):
+    """30 variables de un evento completo: 5 por cada una de las 6 sub-bandas de la DWT, en float64.
+
+    energia_rel: energía de la sub-banda / energía de todas (dónde está el sonido en frecuencia).
+    entropia: entropía de Shannon de la energía de los coeficientes dentro de la sub-banda, dividida entre log(n) para
+      quedar en [0, 1]. Baja = energía concentrada en pocos instantes (transitorio, como un crepitante); alta = repartida.
+    desv: desviación estándar de los coeficientes.
+    curtosis: momento 4 estandarizado, sin restar 3 (igual que en las otras ramas). Alta = picos aislados.
+    pico: máximo absoluto de los coeficientes.
+
+    Sub-banda degenerada: curtosis = 0, misma regla que el cuadro degenerado de la rama 2. Se considera degenerada si su
+    desviación es menor que TOL_DWT veces la amplitud máxima del evento: con una señal constante, las sub-bandas de
+    detalle no dan ceros exactos sino residuos de redondeo (~1e-17), y la curtosis de ese residuo sería basura (> 1000).
+    Sub-banda sin energía (por debajo de la misma tolerancia): entropía = 0. Energía total 0: energía relativa = 0.
+    """
+    import pywt
+    seg = np.asarray(seg, dtype=np.float64)
+    if len(seg) == 0:
+        raise ValueError("Evento respiratorio vacío")
+    if pywt.dwt_max_level(len(seg), pywt.Wavelet(wavelet).dec_len) < niveles:
+        raise ValueError(f"Evento de {len(seg)} muestras: no alcanza {niveles} niveles con {wavelet}")
+    coefs = pywt.wavedec(seg, wavelet, mode=modo, level=niveles)
+    tol = TOL_DWT * np.abs(seg).max()
+    energias = np.array([(c ** 2).sum() for c in coefs])
+    total = energias.sum()
+    salida = []
+    for c, e in zip(coefs, energias):
+        e_rel = e / total if total > 0 else 0.0
+        sd = c.std()
+        if np.sqrt(e / len(c)) > tol:
+            p = c ** 2 / e
+            p = p[p > 0]
+            entropia = float(-(p * np.log(p)).sum() / np.log(len(c)))
+        else:
+            entropia = 0.0
+        curt = float((((c - c.mean()) / sd) ** 4).mean()) if sd > tol else 0.0
+        salida += [e_rel, entropia, sd, curt, np.abs(c).max()]
+    return np.array(salida)
+
+
+def variables_wavelet_todas(seg):
+    """Las 30 variables de cada wavelet candidata, concatenadas en el orden de WAVELETS (150 columnas). Se calculan
+    juntas para leer cada grabación una sola vez."""
+    return np.concatenate([variables_wavelet(seg, w) for w in WAVELETS])
+
+
+def nombres_wavelet(wavelet):
+    return [f"{wavelet}_{b}_{v}" for b in BANDAS_DWT for v in NOMBRES_WAVELET]
+
+
+def elegir_por_1ee(f1_por_pliegue, orden):
+    """Regla de selección declarada antes de ver resultados.
+
+    f1_por_pliegue: {candidata: arreglo con el F1 Discontinuo de cada pliegue externo}. Se toma la de mayor media; su
+    error estándar es desv / sqrt(pliegues). Son empate todas las que quedan a menos de 1 EE de ella, y entre las
+    empatadas gana la primera de `orden` (la más simple). Devuelve la elegida y la tabla con la que se decidió."""
+    filas = []
+    for c in orden:
+        v = np.asarray(f1_por_pliegue[c], dtype=float)
+        filas.append({"candidata": c, "media": v.mean(), "EE": v.std(ddof=1) / np.sqrt(len(v))})
+    t = pd.DataFrame(filas).set_index("candidata")
+    mejor = t["media"].idxmax()
+    umbral = t.loc[mejor, "media"] - t.loc[mejor, "EE"]
+    t["empata con la mejor (1 EE)"] = t["media"] >= umbral
+    elegida = next(c for c in orden if t.loc[c, "empata con la mejor (1 EE)"])
+    t["elegida"] = t.index == elegida
+    return elegida, t
 
 
 # ---------------------------------------------------------------------------------------------------------------------

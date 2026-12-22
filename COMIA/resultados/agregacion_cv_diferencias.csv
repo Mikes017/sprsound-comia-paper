@@ -1,0 +1,5 @@
+comparación,métrica,diferencia,IC 95 %,p (permutación)
+base robusta − base62,F1 Discontinuo,-3.0120139240817068,-7.2 a 0.3,0.07589241075892411
+base robusta − base62,F1 macro,-1.372182883997823,-3.3 a 0.1,0.101989801019898
+multiescala robusta − multiescala,F1 Discontinuo,-1.4170721451312573,-4.0 a 1.1,0.2800719928007199
+multiescala robusta − multiescala,F1 macro,0.22883534665308503,-1.2 a 1.7,0.778022197780222

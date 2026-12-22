@@ -1,0 +1,13 @@
+comparación,métrica,papel,diferencia,IC 95 %,p (permutación)
+multiescala − base62,F1 Discontinuo,principal,-2.646727982531594,-8.8 a 5.8,0.5867413258674132
+multiescala − base62,F1 macro,principal,-7.348032226609234,-11.0 a -2.0,0.0374962503749625
+base62 + multiescala − base62,F1 Discontinuo,segunda preespecificada,1.3566872532145382,-5.3 a 9.8,0.7510248975102489
+base62 + multiescala − base62,F1 macro,segunda preespecificada,0.3604456503847331,-2.0 a 3.6,0.8125187481251874
+ms04 − base62,F1 Discontinuo,exploratoria,-9.909783311317838,-16.6 a -0.4,0.0504949505049495
+ms04 − base62,F1 macro,exploratoria,-11.498684947048176,-16.3 a -6.0,0.0015998400159984002
+ms08 − base62,F1 Discontinuo,exploratoria,-8.300331626903635,-16.8 a 2.9,0.19568043195680432
+ms08 − base62,F1 macro,exploratoria,-10.603539902511955,-15.7 a -4.4,0.013898610138986101
+ms16 − base62,F1 Discontinuo,exploratoria,-5.832596196373288,-12.4 a 3.5,0.24597540245975402
+ms16 − base62,F1 macro,exploratoria,-8.69757213465126,-12.9 a -3.3,0.0064993500649935
+ms32 − base62,F1 Discontinuo,exploratoria,-5.711074238612646,-12.5 a 1.0,0.22357764223577642
+ms32 − base62,F1 macro,exploratoria,-9.541070400622822,-13.8 a -4.4,0.0018998100189981002

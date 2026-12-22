@@ -1,0 +1,35 @@
+[NbConvertApp] Converting notebook COMIA_05_Tres_ramas.ipynb to notebook
+0.01s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.01s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_22436_006ce26abecf4083bf5b687737a7bfb0_6506f4edc3604c9c83c29fd9e7da3cc2'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_22436_1d7ad35083ef4d918b713877afcf459f_3f6db2682d484de3950f2cbc4df101cb'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_22436_ab8ed30a73cd452caba2d9c65370d96e_3aa2d731c0ad49bbadafa8e62d660bc3'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_22436_622ad2c6c64e460c98d47ca0539e6e05_99af80da35894e6088836a8a9fa4392c'
+Traceback (most recent call last):
+  File "C:\Users\pinki\Desktop\escuela\Sound-Proyecto\.venv-comia\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\pinki\\AppData\\Local\\Temp\\joblib_memmapping_folder_22436_b756a863b3a5437ab78fde43279fc760_ed6ba7ac9ce94bedafe3b58faeffd594'
+[NbConvertApp] Writing 125987 bytes to COMIA_05_Tres_ramas.ipynb
